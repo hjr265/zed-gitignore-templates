@@ -1,6 +1,7 @@
 {
   "Use Actionscript.gitignore": {
     "prefix": "Actionscript.gitignore",
+    "description": "GitHub gitignore: Actionscript.gitignore",
     "body": [
       "# Build and Release Folders",
       "bin-debug/",
@@ -20,24 +21,24 @@
       "# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`",
       "# should NOT be excluded as they contain compiler settings and other important",
       "# information for Eclipse / Flash Builder.",
-      "",
       "$0"
     ]
   },
   "Use Ada.gitignore": {
     "prefix": "Ada.gitignore",
+    "description": "GitHub gitignore: Ada.gitignore",
     "body": [
       "# Object file",
       "*.o",
       "",
       "# Ada Library Information",
       "*.ali",
-      "",
       "$0"
     ]
   },
   "Use AdventureGameStudio.gitignore": {
     "prefix": "AdventureGameStudio.gitignore",
+    "description": "GitHub gitignore: AdventureGameStudio.gitignore",
     "body": [
       "# Built things",
       "_Debug/",
@@ -70,51 +71,21 @@
       "",
       "# Log files",
       "warnings.log",
-      "",
       "$0"
     ]
   },
   "Use Agda.gitignore": {
     "prefix": "Agda.gitignore",
+    "description": "GitHub gitignore: Agda.gitignore",
     "body": [
       "*.agdai",
       "**/MAlonzo/**",
-      "",
-      "$0"
-    ]
-  },
-  "Use AL.gitignore": {
-    "prefix": "AL.gitignore",
-    "body": [
-      "### AL ###",
-      "#Template for AL projects for Dynamics 365 Business Central",
-      "#launch.json folder",
-      ".vscode/",
-      "#Cache folder",
-      ".alcache/",
-      "#Symbols folder",
-      ".alpackages/",
-      "#Snapshots folder",
-      ".snapshots/",
-      "#Testing Output folder",
-      ".output/",
-      "#Extension App-file",
-      "*.app",
-      "#Rapid Application Development File",
-      "rad.json",
-      "#Translation Base-file",
-      "*.g.xlf",
-      "#License-files",
-      "*.bclicense",
-      "*.flf",
-      "#Test results file",
-      "TestResults.xml",
-      "",
       "$0"
     ]
   },
   "Use Android.gitignore": {
     "prefix": "Android.gitignore",
+    "description": "GitHub gitignore: Android.gitignore",
     "body": [
       "# Gradle files",
       ".gradle/",
@@ -151,12 +122,12 @@
       "",
       "# Android Profiling",
       "*.hprof",
-      "",
       "$0"
     ]
   },
   "Use Angular.gitignore": {
     "prefix": "Angular.gitignore",
+    "description": "GitHub gitignore: Angular.gitignore",
     "body": [
       "# Angular specific",
       "/dist/",
@@ -169,8 +140,6 @@
       "",
       "# Node modules and dependency files",
       "/node_modules/",
-      "/package-lock.json",
-      "/yarn.lock",
       "",
       "# Environment files",
       "/.env",
@@ -186,31 +155,31 @@
       "npm-debug.log*",
       "yarn-debug.log*",
       "yarn-error.log*",
-      "",
-      "$0"
-    ]
-  },
-  "Use AppceleratorTitanium.gitignore": {
-    "prefix": "AppceleratorTitanium.gitignore",
-    "body": [
-      "# Build folder and log file",
-      "build/",
-      "build.log",
-      "",
       "$0"
     ]
   },
   "Use AppEngine.gitignore": {
     "prefix": "AppEngine.gitignore",
+    "description": "GitHub gitignore: AppEngine.gitignore",
     "body": [
       "# Google App Engine generated folder",
       "appengine-generated/",
-      "",
+      "$0"
+    ]
+  },
+  "Use AppceleratorTitanium.gitignore": {
+    "prefix": "AppceleratorTitanium.gitignore",
+    "description": "GitHub gitignore: AppceleratorTitanium.gitignore",
+    "body": [
+      "# Build folder and log file",
+      "build/",
+      "build.log",
       "$0"
     ]
   },
   "Use ArchLinuxPackages.gitignore": {
     "prefix": "ArchLinuxPackages.gitignore",
+    "description": "GitHub gitignore: ArchLinuxPackages.gitignore",
     "body": [
       "*.tar",
       "*.tar.*",
@@ -226,12 +195,12 @@
       "",
       "pkg/",
       "src/",
-      "",
       "$0"
     ]
   },
   "Use Autotools.gitignore": {
     "prefix": "Autotools.gitignore",
+    "description": "GitHub gitignore: Autotools.gitignore",
     "body": [
       "# http://www.gnu.org/software/automake",
       "",
@@ -287,12 +256,12 @@
       "# can automatically generate from config.status script",
       "# (which is called by configure script))",
       "Makefile",
-      "",
       "$0"
     ]
   },
   "Use Ballerina.gitignore": {
     "prefix": "Ballerina.gitignore",
+    "description": "GitHub gitignore: Ballerina.gitignore",
     "body": [
       "# generated files",
       "target/",
@@ -305,183 +274,12 @@
       "Config.toml",
       "# the config files used for testing, Uncomment the following line if you want to commit the test config files",
       "#!**/tests/Config.toml",
-      "",
-      "$0"
-    ]
-  },
-  "Use bun.gitignore": {
-    "prefix": "bun.gitignore",
-    "body": [
-      "# Logs",
-      "logs",
-      "*.log",
-      "npm-debug.log*",
-      "yarn-debug.log*",
-      "yarn-error.log*",
-      "lerna-debug.log*",
-      "",
-      "# database",
-      "*.sqlite",
-      "",
-      "# package-json",
-      "package-json.lock",
-      "",
-      "# bun deploy file",
-      "node_modules.bun",
-      "",
-      "# Diagnostic reports (https://nodejs.org/api/report.html)",
-      "report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json",
-      "",
-      "# Runtime data",
-      "pids",
-      "*.pid",
-      "*.seed",
-      "*.pid.lock",
-      "",
-      "# Directory for instrumented libs generated by jscoverage/JSCover",
-      "lib-cov",
-      "",
-      "# Coverage directory used by tools like istanbul",
-      "coverage",
-      "*.lcov",
-      "",
-      "# nyc test coverage",
-      ".nyc_output",
-      "",
-      "# Grunt intermediate storage (https://gruntjs.com/creating-plugins#storing-task-files)",
-      ".grunt",
-      "",
-      "# Bower dependency directory (https://bower.io/)",
-      "bower_components",
-      "",
-      "# node-waf configuration",
-      ".lock-wscript",
-      "",
-      "# Compiled binary addons (https://nodejs.org/api/addons.html)",
-      "build/Release",
-      "",
-      "# Dependency directories",
-      "node_modules/",
-      "jspm_packages/",
-      "",
-      "# TypeScript v1 declaration files",
-      "typings/",
-      "",
-      "# TypeScript cache",
-      "*.tsbuildinfo",
-      "",
-      "# Optional npm cache directory",
-      ".npm",
-      "",
-      "# Optional eslint cache",
-      ".eslintcache",
-      "",
-      "# Microbundle cache",
-      ".rpt2_cache/",
-      ".rts2_cache_cjs/",
-      ".rts2_cache_es/",
-      ".rts2_cache_umd/",
-      "",
-      "# Optional REPL history",
-      ".node_repl_history",
-      "",
-      "# Output of 'npm pack'",
-      "*.tgz",
-      "",
-      "# Yarn Integrity file",
-      ".yarn-integrity",
-      "",
-      "# dotenv environment variables file",
-      ".env",
-      ".env.test",
-      "",
-      "# parcel-bundler cache (https://parceljs.org/)",
-      ".cache",
-      "",
-      "# Next.js build output",
-      ".next",
-      "",
-      "# Nuxt.js build / generate output",
-      ".nuxt",
-      "dist",
-      "",
-      "# Gatsby files",
-      ".cache/",
-      "# Comment in the public line in if your project uses Gatsby and *not* Next.js",
-      "# https://nextjs.org/blog/next-9-1#public-directory-support",
-      "# public",
-      "",
-      "# vuepress build output",
-      ".vuepress/dist",
-      "",
-      "# Serverless directories",
-      ".serverless/",
-      "",
-      "# FuseBox cache",
-      ".fusebox/",
-      "",
-      "# DynamoDB Local files",
-      ".dynamodb/",
-      "",
-      "# TernJS port file",
-      ".tern-port",
-      "",
-      "$0"
-    ]
-  },
-  "Use CakePHP.gitignore": {
-    "prefix": "CakePHP.gitignore",
-    "body": [
-      "# CakePHP 3",
-      "",
-      "/vendor/*",
-      "/config/app.php",
-      "",
-      "/tmp/cache/models/*",
-      "!/tmp/cache/models/empty",
-      "/tmp/cache/persistent/*",
-      "!/tmp/cache/persistent/empty",
-      "/tmp/cache/views/*",
-      "!/tmp/cache/views/empty",
-      "/tmp/sessions/*",
-      "!/tmp/sessions/empty",
-      "/tmp/tests/*",
-      "!/tmp/tests/empty",
-      "",
-      "/logs/*",
-      "!/logs/empty",
-      "",
-      "# CakePHP 2",
-      "",
-      "/app/tmp/*",
-      "/app/Config/core.php",
-      "/app/Config/database.php",
-      "/vendors/*",
-      "",
-      "$0"
-    ]
-  },
-  "Use CFWheels.gitignore": {
-    "prefix": "CFWheels.gitignore",
-    "body": [
-      "# unpacked plugin folders",
-      "plugins/**/*",
-      "",
-      "# files directory where uploads go",
-      "files",
-      "",
-      "# DBMigrate plugin: generated SQL",
-      "db/sql",
-      "",
-      "# AssetBundler plugin: generated bundles",
-      "javascripts/bundles",
-      "stylesheets/bundles",
-      "",
       "$0"
     ]
   },
   "Use C++.gitignore": {
     "prefix": "C++.gitignore",
+    "description": "GitHub gitignore: C++.gitignore",
     "body": [
       "# Prerequisites",
       "*.d",
@@ -524,9 +322,9 @@
       "*.app",
       "",
       "# Build directories",
-      "build/",
-      "Build/",
-      "build-*/",
+      "[Bb]uild/",
+      "[Bb]uild-*/",
+      "cmake-build-*/",
       "",
       "# CMake generated files",
       "CMakeFiles/",
@@ -551,12 +349,12 @@
       "# test output & cache",
       "Testing/",
       ".cache/",
-      "",
       "$0"
     ]
   },
   "Use C.gitignore": {
     "prefix": "C.gitignore",
+    "description": "GitHub gitignore: C.gitignore",
     "body": [
       "# Prerequisites",
       "*.d",
@@ -609,16 +407,106 @@
       "modules.order",
       "Module.symvers",
       "Mkfile.old",
-      "dkms.conf",
       "",
       "# debug information files",
       "*.dwo",
+      "$0"
+    ]
+  },
+  "Use CFWheels.gitignore": {
+    "prefix": "CFWheels.gitignore",
+    "description": "GitHub gitignore: CFWheels.gitignore",
+    "body": [
+      "# unpacked plugin folders",
+      "plugins/**/*",
       "",
+      "# files directory where uploads go",
+      "files",
+      "",
+      "# DBMigrate plugin: generated SQL",
+      "db/sql",
+      "",
+      "# AssetBundler plugin: generated bundles",
+      "javascripts/bundles",
+      "stylesheets/bundles",
+      "$0"
+    ]
+  },
+  "Use CMake.gitignore": {
+    "prefix": "CMake.gitignore",
+    "description": "GitHub gitignore: CMake.gitignore",
+    "body": [
+      "CMakeLists.txt.user",
+      "CMakeCache.txt",
+      "CMakeFiles",
+      "CMakeScripts",
+      "Testing",
+      "Makefile",
+      "cmake_install.cmake",
+      "install_manifest.txt",
+      "compile_commands.json",
+      "CTestTestfile.cmake",
+      "_CPack_Packages/",
+      "_deps",
+      "CMakeUserPresets.json",
+      "",
+      "# CLion",
+      "#  JetBrains specific template is maintained in a separate JetBrains.gitignore that can",
+      "#  be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore",
+      "#  and can be added to the global gitignore or merged into this file.  For a more nuclear",
+      "#  option (not recommended) you can uncomment the following to ignore the entire idea folder.",
+      "#cmake-build-*",
+      "$0"
+    ]
+  },
+  "Use CUDA.gitignore": {
+    "prefix": "CUDA.gitignore",
+    "description": "GitHub gitignore: CUDA.gitignore",
+    "body": [
+      "*.i",
+      "*.ii",
+      "*.gpu",
+      "*.ptx",
+      "*.cubin",
+      "*.fatbin",
+      "$0"
+    ]
+  },
+  "Use CakePHP.gitignore": {
+    "prefix": "CakePHP.gitignore",
+    "description": "GitHub gitignore: CakePHP.gitignore",
+    "body": [
+      "# CakePHP 3",
+      "",
+      "/vendor/*",
+      "/config/app.php",
+      "",
+      "/tmp/cache/models/*",
+      "!/tmp/cache/models/empty",
+      "/tmp/cache/persistent/*",
+      "!/tmp/cache/persistent/empty",
+      "/tmp/cache/views/*",
+      "!/tmp/cache/views/empty",
+      "/tmp/sessions/*",
+      "!/tmp/sessions/empty",
+      "/tmp/tests/*",
+      "!/tmp/tests/empty",
+      "",
+      "/logs/*",
+      "!/logs/empty",
+      "",
+      "# CakePHP 2",
+      "",
+      "/app/tmp/*",
+      "/app/Config/core.php",
+      "/app/Config/database.php",
+      "/vendors/*",
       "$0"
     ]
   },
   "Use ChefCookbook.gitignore": {
     "prefix": "ChefCookbook.gitignore",
+    "description": "GitHub gitignore: ChefCookbook.gitignore",
     "body": [
       ".vagrant",
       "/cookbooks",
@@ -629,12 +517,12 @@
       "",
       ".kitchen/",
       ".kitchen.local.yml",
-      "",
       "$0"
     ]
   },
   "Use Clojure.gitignore": {
     "prefix": "Clojure.gitignore",
+    "description": "GitHub gitignore: Clojure.gitignore",
     "body": [
       "pom.xml",
       "pom.xml.asc",
@@ -650,38 +538,12 @@
       ".lein-failures",
       ".nrepl-port",
       ".cpcache/",
-      "",
-      "$0"
-    ]
-  },
-  "Use CMake.gitignore": {
-    "prefix": "CMake.gitignore",
-    "body": [
-      "CMakeLists.txt.user",
-      "CMakeCache.txt",
-      "CMakeFiles",
-      "CMakeScripts",
-      "Testing",
-      "Makefile",
-      "cmake_install.cmake",
-      "install_manifest.txt",
-      "compile_commands.json",
-      "CTestTestfile.cmake",
-      "_deps",
-      "CMakeUserPresets.json",
-      "",
-      "# CLion",
-      "#  JetBrains specific template is maintained in a separate JetBrains.gitignore that can",
-      "#  be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore",
-      "#  and can be added to the global gitignore or merged into this file.  For a more nuclear",
-      "#  option (not recommended) you can uncomment the following to ignore the entire idea folder.",
-      "#cmake-build-*",
-      "",
       "$0"
     ]
   },
   "Use CodeIgniter.gitignore": {
     "prefix": "CodeIgniter.gitignore",
+    "description": "GitHub gitignore: CodeIgniter.gitignore",
     "body": [
       "*/config/development",
       "*/logs/log-*.php",
@@ -701,12 +563,12 @@
       "!application/logs/index.html",
       "!application/logs/.htaccess",
       "/vendor/",
-      "",
       "$0"
     ]
   },
   "Use CommonLisp.gitignore": {
     "prefix": "CommonLisp.gitignore",
+    "description": "GitHub gitignore: CommonLisp.gitignore",
     "body": [
       "*.FASL",
       "*.fasl",
@@ -725,12 +587,12 @@
       "*.sx32fsl",
       "*.wx64fsl",
       "*.wx32fsl",
-      "",
       "$0"
     ]
   },
   "Use Composer.gitignore": {
     "prefix": "Composer.gitignore",
+    "description": "GitHub gitignore: Composer.gitignore",
     "body": [
       "composer.phar",
       "/vendor/",
@@ -738,12 +600,12 @@
       "# Commit your application's lock file https://getcomposer.org/doc/01-basic-usage.md#commit-your-composer-lock-file-to-version-control",
       "# You may choose to ignore a library lock file http://getcomposer.org/doc/02-libraries.md#lock-file",
       "# composer.lock",
-      "",
       "$0"
     ]
   },
   "Use Concrete5.gitignore": {
     "prefix": "Concrete5.gitignore",
+    "description": "GitHub gitignore: Concrete5.gitignore",
     "body": [
       "# ignore the error log and .htaccess and others",
       "error_log",
@@ -766,12 +628,12 @@
       "",
       "# ignore sitemap.xml",
       "/sitemap.xml",
-      "",
       "$0"
     ]
   },
   "Use Coq.gitignore": {
     "prefix": "Coq.gitignore",
+    "description": "GitHub gitignore: Coq.gitignore",
     "body": [
       ".*.aux",
       ".*.d",
@@ -818,42 +680,71 @@
       "time-of-build-before.log",
       "time-of-build-both.log",
       "time-of-build-pretty.log",
-      "",
       "$0"
     ]
   },
   "Use CraftCMS.gitignore": {
     "prefix": "CraftCMS.gitignore",
+    "description": "GitHub gitignore: CraftCMS.gitignore",
     "body": [
       "# Craft 2 Storage (https://craftcms.com/support/craft-storage-gitignore)",
       "# not necessary for Craft 3 (https://github.com/craftcms/craft/issues/26)",
       "/craft/storage/*",
       "!/craft/storage/rebrand",
-      "",
       "$0"
     ]
   },
-  "Use CUDA.gitignore": {
-    "prefix": "CUDA.gitignore",
+  "Use D.gitignore": {
+    "prefix": "D.gitignore",
+    "description": "GitHub gitignore: D.gitignore",
     "body": [
-      "*.i",
-      "*.ii",
-      "*.gpu",
-      "*.ptx",
-      "*.cubin",
-      "*.fatbin",
+      "# Compiled Object files",
+      "*.o",
+      "*.obj",
       "",
+      "# Compiled Dynamic libraries",
+      "*.so",
+      "*.dylib",
+      "*.dll",
+      "",
+      "# Compiled Static libraries",
+      "*.a",
+      "*.lib",
+      "",
+      "# Executables",
+      "*.exe",
+      "",
+      "# DUB",
+      ".dub",
+      "docs.json",
+      "__dummy.html",
+      "docs/",
+      "",
+      "# Code coverage",
+      "*.lst",
+      "$0"
+    ]
+  },
+  "Use DM.gitignore": {
+    "prefix": "DM.gitignore",
+    "description": "GitHub gitignore: DM.gitignore",
+    "body": [
+      "*.dmb",
+      "*.rsc",
+      "*.int",
+      "*.lk",
+      "*.zip",
       "$0"
     ]
   },
   "Use Dart.gitignore": {
     "prefix": "Dart.gitignore",
+    "description": "GitHub gitignore: Dart.gitignore",
     "body": [
       "# See https://www.dartlang.org/guides/libraries/private-files",
       "",
       "# Files and directories created by pub",
       ".dart_tool/",
-      ".packages",
       "build/",
       "# If you're building an application, you may want to check-in your pubspec.lock",
       "pubspec.lock",
@@ -878,12 +769,12 @@
       "",
       ".flutter-plugins",
       ".flutter-plugins-dependencies",
-      "",
       "$0"
     ]
   },
   "Use Delphi.gitignore": {
     "prefix": "Delphi.gitignore",
+    "description": "GitHub gitignore: Delphi.gitignore",
     "body": [
       "# Uncomment these types if you want even more clean repository. But be careful.",
       "# It can make harm to an existing project source. Read explanations below.",
@@ -964,15 +855,12 @@
       "",
       "# Castalia statistics file (since XE7 Castalia is distributed with Delphi)",
       "*.stat",
-      "",
-      "# Boss dependency manager vendor folder https://github.com/HashLoad/boss",
-      "modules/",
-      "",
       "$0"
     ]
   },
   "Use Deno.gitignore": {
     "prefix": "Deno.gitignore",
+    "description": "GitHub gitignore: Deno.gitignore",
     "body": [
       "# Deno",
       "# https://deno.com/",
@@ -985,55 +873,12 @@
       "# https://docs.deno.com/runtime/reference/cli/coverage/",
       "coverage/",
       "*.lcov",
-      "",
-      "$0"
-    ]
-  },
-  "Use D.gitignore": {
-    "prefix": "D.gitignore",
-    "body": [
-      "# Compiled Object files",
-      "*.o",
-      "*.obj",
-      "",
-      "# Compiled Dynamic libraries",
-      "*.so",
-      "*.dylib",
-      "*.dll",
-      "",
-      "# Compiled Static libraries",
-      "*.a",
-      "*.lib",
-      "",
-      "# Executables",
-      "*.exe",
-      "",
-      "# DUB",
-      ".dub",
-      "docs.json",
-      "__dummy.html",
-      "docs/",
-      "",
-      "# Code coverage",
-      "*.lst",
-      "",
-      "$0"
-    ]
-  },
-  "Use DM.gitignore": {
-    "prefix": "DM.gitignore",
-    "body": [
-      "*.dmb",
-      "*.rsc",
-      "*.int",
-      "*.lk",
-      "*.zip",
-      "",
       "$0"
     ]
   },
   "Use Dotnet.gitignore": {
     "prefix": "Dotnet.gitignore",
+    "description": "GitHub gitignore: Dotnet.gitignore",
     "body": [
       "## A streamlined .gitignore for modern .NET projects",
       "## including temporary files, build results, and",
@@ -1092,12 +937,12 @@
       "*.VisualState.xml",
       "TestResult.xml",
       "nunit-*.xml",
-      "",
       "$0"
     ]
   },
   "Use Drupal.gitignore": {
     "prefix": "Drupal.gitignore",
+    "description": "GitHub gitignore: Drupal.gitignore",
     "body": [
       "# gitignore template for Drupal 8 projects",
       "#",
@@ -1164,12 +1009,23 @@
       "/drush",
       "/drupal.phar",
       "/drupal",
-      "",
+      "$0"
+    ]
+  },
+  "Use EPiServer.gitignore": {
+    "prefix": "EPiServer.gitignore",
+    "description": "GitHub gitignore: EPiServer.gitignore",
+    "body": [
+      "######################",
+      "## EPiServer Files",
+      "######################",
+      "*License.config",
       "$0"
     ]
   },
   "Use Eagle.gitignore": {
     "prefix": "Eagle.gitignore",
+    "description": "GitHub gitignore: Eagle.gitignore",
     "body": [
       "# Ignore list for Eagle, a PCB layout tool",
       "",
@@ -1222,85 +1078,12 @@
       "",
       "# file locks introduced since 7.x",
       "*.lck",
-      "",
-      "$0"
-    ]
-  },
-  "Use ecu.test.gitignore": {
-    "prefix": "ecu.test.gitignore",
-    "body": [
-      "# gitignore template for ecu.test workspaces - by tracetronic https://tracetronic.com",
-      "# website: https://www.ecu-test.com",
-      "#   * all directories are related to the default directories, please adapt the .gitignore if you use customized directories",
-      "",
-      "# Dynamic workspace settings",
-      "#   * We don't recommend to ignore the .workspace directory, because of important",
-      "#     * project specific settings",
-      "#     * local user settings",
-      ".workspace/ETdrive.xml",
-      ".workspace/favorites.xml",
-      ".workspace/filters.xml",
-      ".workspace/generators.xml",
-      ".workspace/history.xml",
-      ".workspace/parallelExecution.xml",
-      ".workspace/signalviewer.xml",
-      ".workspace/signalViewerHistory.json",
-      ".workspace/signalviewer2layout.xml",
-      ".workspace/testeditor.xml",
-      ".workspace/tooladapter.xml",
-      ".workspace/view.xml",
-      "# optional, if your process depends on this file remove exclusion",
-      ".workspace/attributeLists.xml",
-      ".workspace/interactiveexecution.xml",
-      ".workspace/protocol.xml",
-      ".workspace/pythonlibrary.xml",
-      "# deprecated, support for older versions",
-      ".workspace/traceexplorer.xml",
-      "",
-      "# Custom file formats and test dependencies",
-      "#  * you can manage your artifacts also with test.guide (https://www.test-guide.info) and reference them via Playbooks",
-      "*.arxml",
-      "*.a2l",
-      "*.dbc",
-      "*.hex",
-      "*.s19",
-      "[tT]estdata",
-      "[tT]estdaten",
-      "",
-      "# Test results and test execution related content",
-      "#   * Git is not intended to store and provide test results for all iterations",
-      "#   * We recommend to use test.guide (https://www.test-guide.info) for the test report management",
-      "TestReports",
-      "",
-      "# Report generators and templates",
-      "#   * if you want to provide (f.e.) your own report generators exclude the directory here and ignore only the unnecessary subdirectories",
-      "Templates",
-      "",
-      "# optional, default for external Python libraries",
-      "PyLibs",
-      "",
-      "# Exclude large binary artifacts",
-      "#  * you can manage your artifacts also with test.guide (https://www.test-guide.info) and reference them via Playbooks",
-      "Offline-FIUs",
-      "Offline-Models",
-      "Offline-SGBDs",
-      "*.exe",
-      "*.msi",
-      "*.zip",
-      "*.7z",
-      "",
-      "# Exclude default and custom temporary directories",
-      "Backup_*",
-      "",
-      "# Python bytecode and cache files",
-      "__pycache__/",
-      "*.py[cod]",
-      "",
       "$0"
     ]
   },
   "Use Elisp.gitignore": {
     "prefix": "Elisp.gitignore",
+    "description": "GitHub gitignore: Elisp.gitignore",
     "body": [
       "# Compiled",
       "*.elc",
@@ -1319,51 +1102,62 @@
       "",
       "# Undo-tree save-files",
       "*.~undo-tree",
-      "",
       "$0"
     ]
   },
   "Use Elixir.gitignore": {
     "prefix": "Elixir.gitignore",
+    "description": "GitHub gitignore: Elixir.gitignore",
     "body": [
-      "/_build",
-      "/cover",
-      "/deps",
-      "/doc",
-      "/.fetch",
-      "erl_crash.dump",
-      "*.ez",
-      "*.beam",
-      "/config/*.secret.exs",
-      ".elixir_ls/",
+      "# The directory Mix will write compiled artifacts to.",
+      "/_build/",
       "",
+      "# If you run \"mix test --cover\", coverage assets end up here.",
+      "/cover/",
+      "",
+      "# The directory Mix downloads your dependencies sources to.",
+      "/deps/",
+      "",
+      "# Where third-party dependencies like ExDoc output generated docs.",
+      "/doc/",
+      "",
+      "# Temporary files, for example, from tests.",
+      "/tmp/",
+      "",
+      "# If the VM crashes, it generates a dump, let's ignore it too.",
+      "erl_crash.dump",
+      "",
+      "# Also ignore archive artifacts (built via \"mix archive.build\").",
+      "*.ez",
+      "",
+      "# Ignore package tarball (built via \"mix hex.build\").",
+      "*.tar",
+      "",
+      "# Compiled files (usually in /_build/).",
+      "*.beam",
+      "",
+      "# Sensitive configuration, common convention in older Phoenix applications.",
+      "/config/*.secret.exs",
+      "",
+      "# Language Server temporary files.",
+      ".elixir_ls/",
       "$0"
     ]
   },
   "Use Elm.gitignore": {
     "prefix": "Elm.gitignore",
+    "description": "GitHub gitignore: Elm.gitignore",
     "body": [
       "# elm-package generated files",
       "elm-stuff",
       "# elm-repl generated files",
       "repl-temp-*",
-      "",
-      "$0"
-    ]
-  },
-  "Use EPiServer.gitignore": {
-    "prefix": "EPiServer.gitignore",
-    "body": [
-      "######################",
-      "## EPiServer Files",
-      "######################",
-      "*License.config",
-      "",
       "$0"
     ]
   },
   "Use Erlang.gitignore": {
     "prefix": "Erlang.gitignore",
+    "description": "GitHub gitignore: Erlang.gitignore",
     "body": [
       ".eunit",
       "*.o",
@@ -1382,12 +1176,12 @@
       ".rebar3",
       "_build/",
       "_checkouts/",
-      "",
       "$0"
     ]
   },
   "Use ExpressionEngine.gitignore": {
     "prefix": "ExpressionEngine.gitignore",
+    "description": "GitHub gitignore: ExpressionEngine.gitignore",
     "body": [
       ".DS_Store",
       "",
@@ -1408,12 +1202,12 @@
       "thumbs/",
       "_thumbs/",
       "*/expressionengine/cache/*",
-      "",
       "$0"
     ]
   },
   "Use ExtJs.gitignore": {
     "prefix": "ExtJs.gitignore",
+    "description": "GitHub gitignore: ExtJs.gitignore",
     "body": [
       ".architect",
       "bootstrap.css",
@@ -1429,21 +1223,21 @@
       "resources/sass/.sass-cache/",
       "resources/.arch-internal-preview.css",
       ".arch-internal-preview.css",
-      "",
       "$0"
     ]
   },
   "Use Fancy.gitignore": {
     "prefix": "Fancy.gitignore",
+    "description": "GitHub gitignore: Fancy.gitignore",
     "body": [
       "*.rbc",
       "*.fyc",
-      "",
       "$0"
     ]
   },
   "Use Finale.gitignore": {
     "prefix": "Finale.gitignore",
+    "description": "GitHub gitignore: Finale.gitignore",
     "body": [
       "*.bak",
       "*.db",
@@ -1458,12 +1252,12 @@
       "# Some versions of Finale have a bug and randomly save extra copies of",
       "# the music source as \"<Filename> copy.mus\"",
       "*copy.mus",
-      "",
       "$0"
     ]
   },
   "Use Firebase.gitignore": {
     "prefix": "Firebase.gitignore",
+    "description": "GitHub gitignore: Firebase.gitignore",
     "body": [
       "# Firebase build and deployment files",
       "/firebase-debug.log",
@@ -1471,7 +1265,6 @@
       ".firebaserc",
       "",
       "# Firebase Hosting",
-      "/firebase.json",
       "*.cache",
       "hosting/.cache",
       "",
@@ -1493,12 +1286,12 @@
       "",
       "# Environment files (local configs)",
       "/.env.*",
-      "",
       "$0"
     ]
   },
   "Use FlaxEngine.gitignore": {
     "prefix": "FlaxEngine.gitignore",
+    "description": "GitHub gitignore: FlaxEngine.gitignore",
     "body": [
       "# Ignore Flax project files",
       "Binaries/",
@@ -1545,12 +1338,12 @@
       "",
       "# Ignore Nuget packages folder",
       "packages/",
-      "",
       "$0"
     ]
   },
   "Use Flutter.gitignore": {
     "prefix": "Flutter.gitignore",
+    "description": "GitHub gitignore: Flutter.gitignore",
     "body": [
       "# Miscellaneous",
       "*.class",
@@ -1560,8 +1353,6 @@
       "*.swp",
       ".buildlog/",
       ".history",
-      "",
-      "",
       "",
       "# Flutter repo-specific",
       "/bin/cache/",
@@ -1599,6 +1390,12 @@
       "linked_*.ds",
       "unlinked.ds",
       "unlinked_spec.ds",
+      "",
+      "# FVM Version Cache",
+      ".fvm/",
+      "",
+      "# Widget Preview related",
+      ".widget_preview/",
       "",
       "# Android related",
       "**/android/**/gradle-wrapper.jar",
@@ -1671,23 +1468,23 @@
       "!**/ios/**/default.perspectivev3",
       "!/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages",
       "!/dev/ci/**/Gemfile.lock",
-      "",
       "$0"
     ]
   },
   "Use ForceDotCom.gitignore": {
     "prefix": "ForceDotCom.gitignore",
+    "description": "GitHub gitignore: ForceDotCom.gitignore",
     "body": [
       ".project",
       ".settings",
       "salesforce.schema",
       "Referenced Packages",
-      "",
       "$0"
     ]
   },
   "Use Fortran.gitignore": {
     "prefix": "Fortran.gitignore",
+    "description": "GitHub gitignore: Fortran.gitignore",
     "body": [
       "# Prerequisites",
       "*.d",
@@ -1730,9 +1527,9 @@
       "*.app",
       "",
       "# Build directories",
-      "build/",
-      "Build/",
-      "build-*/",
+      "[Bb]uild/",
+      "[Bb]uild-*/",
+      "cmake-build-*/",
       "",
       "# CMake generated files",
       "CMakeFiles/",
@@ -1757,12 +1554,12 @@
       "# test output & cache",
       "Testing/",
       ".cache/",
-      "",
       "$0"
     ]
   },
   "Use FuelPHP.gitignore": {
     "prefix": "FuelPHP.gitignore",
+    "description": "GitHub gitignore: FuelPHP.gitignore",
     "body": [
       "# the composer package lock file and install directory",
       "# Commit your application's lock file http://getcomposer.org/doc/01-basic-usage.md#composer-lock-the-lock-file",
@@ -1785,24 +1582,56 @@
       "/fuel/app/logs/*/*/*",
       "/fuel/app/cache/*/*",
       "/fuel/app/config/crypt.php",
+      "$0"
+    ]
+  },
+  "Use GWT.gitignore": {
+    "prefix": "GWT.gitignore",
+    "description": "GitHub gitignore: GWT.gitignore",
+    "body": [
+      "*.class",
       "",
+      "# Package Files #",
+      "*.jar",
+      "*.war",
+      "",
+      "# gwt caches and compiled units #",
+      "war/gwt_bree/",
+      "gwt-unitCache/",
+      "",
+      "# boilerplate generated classes #",
+      ".apt_generated/",
+      "",
+      "# more caches and things from deploy #",
+      "war/WEB-INF/deploy/",
+      "war/WEB-INF/classes/",
+      "",
+      "#compilation logs",
+      ".gwt/",
+      "",
+      "#gwt junit compilation files",
+      "www-test/",
+      "",
+      "#old GWT (1.5) created this dir",
+      ".gwt-tmp/",
       "$0"
     ]
   },
   "Use Gcov.gitignore": {
     "prefix": "Gcov.gitignore",
+    "description": "GitHub gitignore: Gcov.gitignore",
     "body": [
       "# gcc coverage testing tool files",
       "",
       "*.gcno",
       "*.gcda",
       "*.gcov",
-      "",
       "$0"
     ]
   },
   "Use GitBook.gitignore": {
     "prefix": "GitBook.gitignore",
+    "description": "GitHub gitignore: GitBook.gitignore",
     "body": [
       "# Node rules:",
       "## Grunt intermediate storage (http://gruntjs.com/creating-plugins#storing-task-files)",
@@ -1820,12 +1649,12 @@
       "*.epub",
       "*.mobi",
       "*.pdf",
-      "",
       "$0"
     ]
   },
   "Use GitHubPages.gitignore": {
     "prefix": "GitHubPages.gitignore",
+    "description": "GitHub gitignore: GitHubPages.gitignore",
     "body": [
       "# This .gitignore is appropriate for repositories deployed to GitHub Pages and using",
       "# a Gemfile as specified at https://github.com/github/pages-gem#conventional",
@@ -1845,23 +1674,64 @@
       "# counterproductive to check this file into the repository.",
       "# Details at https://github.com/github/pages-gem/issues/768",
       "Gemfile.lock",
-      "",
       "$0"
     ]
   },
   "Use Gleam.gitignore": {
     "prefix": "Gleam.gitignore",
+    "description": "GitHub gitignore: Gleam.gitignore",
     "body": [
       "*.beam",
       "*.ez",
       "/build",
       "erl_crash.dump",
+      "$0"
+    ]
+  },
+  "Use Go.gitignore": {
+    "prefix": "Go.gitignore",
+    "description": "GitHub gitignore: Go.gitignore",
+    "body": [
+      "# If you prefer the allow list template instead of the deny list, see community template:",
+      "# https://github.com/github/gitignore/blob/main/community/Golang/Go.AllowList.gitignore",
+      "#",
+      "# Binaries for programs and plugins",
+      "*.exe",
+      "*.exe~",
+      "*.dll",
+      "*.so",
+      "*.dylib",
       "",
+      "# Test binary, built with `go test -c`",
+      "*.test",
+      "",
+      "# Code coverage profiles and other test artifacts",
+      "*.out",
+      "coverage.html",
+      "coverage.txt",
+      "coverage.xml",
+      "*.coverprofile",
+      "profile.cov",
+      "",
+      "# Dependency directories (remove the comment below to include it)",
+      "# vendor/",
+      "",
+      "# Go workspace file",
+      "go.work",
+      "go.work.sum",
+      "",
+      "# env file",
+      ".env",
+      "",
+      "# Editor/IDE",
+      "# .idea/",
+      "# .vscode/",
       "$0"
     ]
   },
   "Use Godot.gitignore": {
     "prefix": "Godot.gitignore",
+    "description": "GitHub gitignore: Godot.gitignore",
     "body": [
       "# Godot 4.2+ specific ignores",
       "~*.dll",
@@ -1884,50 +1754,16 @@
       "data_*/",
       "mono_crash.*.json",
       "",
-      "$0"
-    ]
-  },
-  "Use Go.gitignore": {
-    "prefix": "Go.gitignore",
-    "body": [
-      "# If you prefer the allow list template instead of the deny list, see community template:",
-      "# https://github.com/github/gitignore/blob/main/community/Golang/Go.AllowList.gitignore",
-      "#",
-      "# Binaries for programs and plugins",
+      "# Export outputs",
       "*.exe",
-      "*.exe~",
-      "*.dll",
-      "*.so",
-      "*.dylib",
-      "",
-      "# Test binary, built with `go test -c`",
-      "*.test",
-      "",
-      "# Code coverage profiles and other test artifacts",
-      "*.out",
-      "coverage.*",
-      "*.coverprofile",
-      "profile.cov",
-      "",
-      "# Dependency directories (remove the comment below to include it)",
-      "# vendor/",
-      "",
-      "# Go workspace file",
-      "go.work",
-      "go.work.sum",
-      "",
-      "# env file",
-      ".env",
-      "",
-      "# Editor/IDE",
-      "# .idea/",
-      "# .vscode/",
-      "",
+      "# Uncomment if your project does not version PCK files as runtime dependencies.",
+      "# *.pck",
       "$0"
     ]
   },
   "Use Gradle.gitignore": {
     "prefix": "Gradle.gitignore",
+    "description": "GitHub gitignore: Gradle.gitignore",
     "body": [
       ".gradle",
       "**/build/",
@@ -1950,12 +1786,12 @@
       ".project",
       "# JDT-specific (Eclipse Java Development Tools)",
       ".classpath",
-      "",
       "$0"
     ]
   },
   "Use Grails.gitignore": {
     "prefix": "Grails.gitignore",
+    "description": "GitHub gitignore: Grails.gitignore",
     "body": [
       "# .gitignore for Grails 1.2 and 1.3",
       "# Although this should work for most versions of grails, it is",
@@ -1990,84 +1826,12 @@
       "",
       "# \"temporary\" build files",
       "/target",
-      "",
-      "$0"
-    ]
-  },
-  "Use GWT.gitignore": {
-    "prefix": "GWT.gitignore",
-    "body": [
-      "*.class",
-      "",
-      "# Package Files #",
-      "*.jar",
-      "*.war",
-      "",
-      "# gwt caches and compiled units #",
-      "war/gwt_bree/",
-      "gwt-unitCache/",
-      "",
-      "# boilerplate generated classes #",
-      ".apt_generated/",
-      "",
-      "# more caches and things from deploy #",
-      "war/WEB-INF/deploy/",
-      "war/WEB-INF/classes/",
-      "",
-      "#compilation logs",
-      ".gwt/",
-      "",
-      "#gwt junit compilation files",
-      "www-test/",
-      "",
-      "#old GWT (1.5) created this dir",
-      ".gwt-tmp/",
-      "",
-      "$0"
-    ]
-  },
-  "Use Haskell.gitignore": {
-    "prefix": "Haskell.gitignore",
-    "body": [
-      "dist",
-      "dist-*",
-      "cabal-dev",
-      "*.o",
-      "*.hi",
-      "*.hie",
-      "*.chi",
-      "*.chs.h",
-      "*.dyn_o",
-      "*.dyn_hi",
-      ".hpc",
-      ".hsenv",
-      ".cabal-sandbox/",
-      "cabal.sandbox.config",
-      "*.prof",
-      "*.aux",
-      "*.hp",
-      "*.eventlog",
-      ".stack-work/",
-      "cabal.project.local",
-      "cabal.project.local~",
-      ".HTF/",
-      ".ghc.environment.*",
-      "",
-      "$0"
-    ]
-  },
-  "Use Haxe.gitignore": {
-    "prefix": "Haxe.gitignore",
-    "body": [
-      ".haxelib/",
-      ".haxelsp/recording/",
-      "dump/",
-      "",
       "$0"
     ]
   },
   "Use HIP.gitignore": {
     "prefix": "HIP.gitignore",
+    "description": "GitHub gitignore: HIP.gitignore",
     "body": [
       "# HIP.gitignore",
       "# GitHub gitignore template for AMD HIP (ROCm) projects",
@@ -2154,12 +1918,56 @@
       "/tests_output/",
       "# custom sample output directory",
       "/samples_output/",
-      "",
+      "$0"
+    ]
+  },
+  "Use Haskell.gitignore": {
+    "prefix": "Haskell.gitignore",
+    "description": "GitHub gitignore: Haskell.gitignore",
+    "body": [
+      "dist",
+      "dist-*",
+      "cabal-dev",
+      "*.o",
+      "*.hi",
+      "*.hie",
+      "*.chi",
+      "*.chs.h",
+      "*.dyn_o",
+      "*.dyn_hi",
+      "*.p_o",
+      "*.p_hi",
+      "*.p_dyn_o",
+      "*.p_dyn_hi",
+      ".hpc",
+      ".hsenv",
+      ".cabal-sandbox/",
+      "cabal.sandbox.config",
+      "*.prof",
+      "*.aux",
+      "*.hp",
+      "*.eventlog",
+      ".stack-work/",
+      "cabal.project.local",
+      "cabal.project.local~",
+      ".HTF/",
+      ".ghc.environment.*",
+      "$0"
+    ]
+  },
+  "Use Haxe.gitignore": {
+    "prefix": "Haxe.gitignore",
+    "description": "GitHub gitignore: Haxe.gitignore",
+    "body": [
+      ".haxelib/",
+      ".haxelsp/recording/",
+      "dump/",
       "$0"
     ]
   },
   "Use IAR.gitignore": {
     "prefix": "IAR.gitignore",
+    "description": "GitHub gitignore: IAR.gitignore",
     "body": [
       "# Compiled binaries",
       "*.o",
@@ -2208,12 +2016,24 @@
       "",
       "# IAR .dep files",
       "*.dep",
-      "",
+      "$0"
+    ]
+  },
+  "Use IGORPro.gitignore": {
+    "prefix": "IGORPro.gitignore",
+    "description": "GitHub gitignore: IGORPro.gitignore",
+    "body": [
+      "# Avoid including Experiment files: they can be created and edited locally to test the ipf files",
+      "*.pxp",
+      "*.pxt",
+      "*.uxp",
+      "*.uxt",
       "$0"
     ]
   },
   "Use Idris.gitignore": {
     "prefix": "Idris.gitignore",
+    "description": "GitHub gitignore: Idris.gitignore",
     "body": [
       "# Idris 2",
       "*.ttc",
@@ -2222,55 +2042,12 @@
       "# Idris 1",
       "*.ibc",
       "*.o",
-      "",
-      "$0"
-    ]
-  },
-  "Use IGORPro.gitignore": {
-    "prefix": "IGORPro.gitignore",
-    "body": [
-      "# Avoid including Experiment files: they can be created and edited locally to test the ipf files",
-      "*.pxp",
-      "*.pxt",
-      "*.uxp",
-      "*.uxt",
-      "",
-      "$0"
-    ]
-  },
-  "Use Java.gitignore": {
-    "prefix": "Java.gitignore",
-    "body": [
-      "# Compiled class file",
-      "*.class",
-      "",
-      "# Log file",
-      "*.log",
-      "",
-      "# BlueJ files",
-      "*.ctxt",
-      "",
-      "# Mobile Tools for Java (J2ME)",
-      ".mtj.tmp/",
-      "",
-      "# Package Files #",
-      "*.jar",
-      "*.war",
-      "*.nar",
-      "*.ear",
-      "*.zip",
-      "*.tar.gz",
-      "*.rar",
-      "",
-      "# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml",
-      "hs_err_pid*",
-      "replay_pid*",
-      "",
       "$0"
     ]
   },
   "Use JBoss.gitignore": {
     "prefix": "JBoss.gitignore",
+    "description": "GitHub gitignore: JBoss.gitignore",
     "body": [
       "jboss/server/all/deploy/project.ext",
       "jboss/server/default/deploy/project.ext",
@@ -2291,26 +2068,12 @@
       "# deployed package files #",
       "",
       "*.DEPLOYED",
-      "",
-      "$0"
-    ]
-  },
-  "Use Jekyll.gitignore": {
-    "prefix": "Jekyll.gitignore",
-    "body": [
-      "_site/",
-      ".sass-cache/",
-      ".jekyll-cache/",
-      ".jekyll-metadata",
-      "# Ignore folders generated by Bundler",
-      ".bundle/",
-      "vendor/",
-      "",
       "$0"
     ]
   },
   "Use JENKINS_HOME.gitignore": {
     "prefix": "JENKINS_HOME.gitignore",
+    "description": "GitHub gitignore: JENKINS_HOME.gitignore",
     "body": [
       "# Learn more about Jenkins and JENKINS_HOME directory for which this file is",
       "# intended.",
@@ -2362,12 +2125,57 @@
       "",
       "# As a result, only Jenkins settings and job config.xml files in JENKINS_HOME",
       "# will be tracked by git.",
+      "$0"
+    ]
+  },
+  "Use Java.gitignore": {
+    "prefix": "Java.gitignore",
+    "description": "GitHub gitignore: Java.gitignore",
+    "body": [
+      "# Compiled class file",
+      "*.class",
       "",
+      "# Log file",
+      "*.log",
+      "",
+      "# BlueJ files",
+      "*.ctxt",
+      "",
+      "# Mobile Tools for Java (J2ME)",
+      ".mtj.tmp/",
+      "",
+      "# Package Files #",
+      "*.jar",
+      "*.war",
+      "*.nar",
+      "*.ear",
+      "*.zip",
+      "*.tar.gz",
+      "*.rar",
+      "",
+      "# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml",
+      "hs_err_pid*",
+      "replay_pid*",
+      "$0"
+    ]
+  },
+  "Use Jekyll.gitignore": {
+    "prefix": "Jekyll.gitignore",
+    "description": "GitHub gitignore: Jekyll.gitignore",
+    "body": [
+      "_site/",
+      ".sass-cache/",
+      ".jekyll-cache/",
+      ".jekyll-metadata",
+      "# Ignore folders generated by Bundler",
+      ".bundle/",
+      "vendor/",
       "$0"
     ]
   },
   "Use Joomla.gitignore": {
     "prefix": "Joomla.gitignore",
+    "description": "GitHub gitignore: Joomla.gitignore",
     "body": [
       "/.htaccess",
       "/administrator/cache/*",
@@ -3074,12 +2882,12 @@
       "/README.txt",
       "/robots.txt.dist",
       "/web.config.txt",
-      "",
       "$0"
     ]
   },
   "Use Julia.gitignore": {
     "prefix": "Julia.gitignore",
+    "description": "GitHub gitignore: Julia.gitignore",
     "body": [
       "# Files generated by invoking Julia with --code-coverage",
       "*.jl.cov",
@@ -3113,18 +2921,18 @@
       "",
       "# Conda environment and metadata created in the project directory by the CondaPkg package",
       ".CondaPkg/",
-      "",
       "$0"
     ]
   },
   "Use Katalon.gitignore": {
     "prefix": "Katalon.gitignore",
+    "description": "GitHub gitignore: Katalon.gitignore",
     "body": [
       "# Katalon Test Suite",
       "# Compiled class file",
       "*.class",
       "*.swp",
-      "output",
+      "output/*",
       "!output/.gitkeep",
       "build",
       "",
@@ -3139,7 +2947,6 @@
       "Libs/",
       ".svn/",
       ".gradle",
-      "",
       "",
       "# Log file",
       "*.log",
@@ -3160,12 +2967,12 @@
       "",
       "# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml",
       "hs_err_pid*",
-      "",
       "$0"
     ]
   },
   "Use KiCad.gitignore": {
     "prefix": "KiCad.gitignore",
+    "description": "GitHub gitignore: KiCad.gitignore",
     "body": [
       "# For PCBs designed using KiCad: https://www.kicad.org/",
       "# Format documentation: https://kicad.org/help/file-formats/",
@@ -3210,21 +3017,21 @@
       "",
       "# Local project settings",
       "*.kicad_prl",
-      "",
       "$0"
     ]
   },
   "Use Kohana.gitignore": {
     "prefix": "Kohana.gitignore",
+    "description": "GitHub gitignore: Kohana.gitignore",
     "body": [
       "application/cache/*",
       "application/logs/*",
-      "",
       "$0"
     ]
   },
   "Use Kotlin.gitignore": {
     "prefix": "Kotlin.gitignore",
+    "description": "GitHub gitignore: Kotlin.gitignore",
     "body": [
       "# Compiled class file",
       "*.class",
@@ -3253,12 +3060,12 @@
       "",
       "# Kotlin Gradle plugin data, see https://kotlinlang.org/docs/whatsnew20.html#new-directory-for-kotlin-data-in-gradle-projects",
       ".kotlin/",
-      "",
       "$0"
     ]
   },
   "Use LabVIEW.gitignore": {
     "prefix": "LabVIEW.gitignore",
+    "description": "GitHub gitignore: LabVIEW.gitignore",
     "body": [
       "# Libraries",
       "*.lvlibp",
@@ -3276,14 +3083,15 @@
       "# Metadata",
       "*.aliases",
       "*.lvlps",
+      "*.lvprojstate",
       ".cache/",
       "*.UserState",
-      "",
       "$0"
     ]
   },
   "Use LangChain.gitignore": {
     "prefix": "LangChain.gitignore",
+    "description": "GitHub gitignore: LangChain.gitignore",
     "body": [
       "# gitignore template for LangChain products, e.g., LangGraph, LangSmith",
       "# website: https://www.langchain.com/",
@@ -3291,12 +3099,12 @@
       "",
       "# LangGraph",
       ".langgraph_api/",
-      "",
       "$0"
     ]
   },
   "Use Laravel.gitignore": {
     "prefix": "Laravel.gitignore",
+    "description": "GitHub gitignore: Laravel.gitignore",
     "body": [
       "/vendor/",
       "node_modules/",
@@ -3329,75 +3137,75 @@
       ".env.production",
       ".phpactor.json",
       "auth.json",
-      "",
       "$0"
     ]
   },
   "Use Lasal.gitignore": {
     "prefix": "Lasal.gitignore",
+    "description": "GitHub gitignore: Lasal.gitignore",
     "body": [
-      "## LASAL ###\r",
-      "# website: https://www.sigmatek-automation.com/en/products/engineering-tool-lasal/\r",
-      "\r",
-      "# lasal screen/visu runtime folders generated during build\r",
-      "**/Runtime\r",
-      "**/BAK\r",
-      "**/Language\r",
-      "**/TempPreview\r",
-      "\r",
-      "# lasal class runtime folders generated during build\r",
-      "ProjectInternal\r",
-      "Internal\r",
-      "**/Network/*/*.st\r",
-      "**/Drive/*.st\r",
-      "\r",
-      "# bootdisk files\r",
-      "**/Bootdisk\r",
-      "\r",
-      "# various filetypes generated at runtime or used for internal backups\r",
-      "*.ldi\r",
-      "*.bak\r",
-      "*.lob\r",
-      "*.lba\r",
-      "*.lcb\r",
-      "*.lock\r",
-      "*.plc\r",
-      "*.7z\r",
-      "*.zip\r",
-      "*.lcc\r",
-      "*.lds\r",
-      "\r",
-      "# tag files generated by the compiler\r",
-      "*.mme\r",
-      "**/MaeExp.txt\r",
-      "**/MaeExp.xml\r",
-      "\r",
-      "# SigCLib requires lba and lob files\r",
-      "!cObjLib.lob\r",
-      "!cObjLib.lba\r",
-      "\r",
-      "# opc related classes added automatically from lasal instance\r",
-      "!**/Class/OPC_UA/**\r",
-      "!**/Class/OPC_UA_Client/**\r",
-      "!**/Class/OPC_UA_Server/**\r",
-      "!**/Class/OPC_UA_ModuleBase/**\r",
-      "!**/Class/OPC_UA_AddressSpace/**\r",
-      "!**/Class/OPC_UA_OpenSSL_v1_1_1/**\r",
+      "## LASAL ###",
+      "# website: https://www.sigmatek-automation.com/en/products/engineering-tool-lasal/",
       "",
+      "# lasal screen/visu runtime folders generated during build",
+      "**/Runtime",
+      "**/BAK",
+      "**/Language",
+      "**/TempPreview",
+      "",
+      "# lasal class runtime folders generated during build",
+      "ProjectInternal",
+      "Internal",
+      "**/Network/*/*.st",
+      "**/Drive/*.st",
+      "",
+      "# bootdisk files",
+      "**/Bootdisk",
+      "",
+      "# various filetypes generated at runtime or used for internal backups",
+      "*.ldi",
+      "*.bak",
+      "*.lob",
+      "*.lba",
+      "*.lcb",
+      "*.lock",
+      "*.plc",
+      "*.7z",
+      "*.zip",
+      "*.lcc",
+      "*.lds",
+      "",
+      "# tag files generated by the compiler",
+      "*.mme",
+      "**/MaeExp.txt",
+      "**/MaeExp.xml",
+      "",
+      "# SigCLib requires lba and lob files",
+      "!cObjLib.lob",
+      "!cObjLib.lba",
+      "",
+      "# opc related classes added automatically from lasal instance",
+      "!**/Class/OPC_UA/**",
+      "!**/Class/OPC_UA_Client/**",
+      "!**/Class/OPC_UA_Server/**",
+      "!**/Class/OPC_UA_ModuleBase/**",
+      "!**/Class/OPC_UA_AddressSpace/**",
+      "!**/Class/OPC_UA_OpenSSL_v1_1_1/**",
       "$0"
     ]
   },
   "Use Lean.gitignore": {
     "prefix": "Lean.gitignore",
+    "description": "GitHub gitignore: Lean.gitignore",
     "body": [
       "# cache and other artifacts produced by Lean's Lake build tool",
       ".lake/",
-      "",
       "$0"
     ]
   },
   "Use Leiningen.gitignore": {
     "prefix": "Leiningen.gitignore",
+    "description": "GitHub gitignore: Leiningen.gitignore",
     "body": [
       "pom.xml",
       "pom.xml.asc",
@@ -3413,12 +3221,12 @@
       ".lein-failures",
       ".nrepl-port",
       ".cpcache/",
-      "",
       "$0"
     ]
   },
   "Use LemonStand.gitignore": {
     "prefix": "LemonStand.gitignore",
+    "description": "GitHub gitignore: LemonStand.gitignore",
     "body": [
       "boot.php",
       "index.php",
@@ -3441,12 +3249,12 @@
       "/modules/system/*",
       "/modules/users/*",
       "# add content_*.php if you don't want erase client changes to content",
-      "",
       "$0"
     ]
   },
   "Use Lilypond.gitignore": {
     "prefix": "Lilypond.gitignore",
+    "description": "GitHub gitignore: Lilypond.gitignore",
     "body": [
       "*.pdf",
       "*.ps",
@@ -3454,21 +3262,21 @@
       "*.mid",
       "*.log",
       "*~",
-      "",
       "$0"
     ]
   },
   "Use Lithium.gitignore": {
     "prefix": "Lithium.gitignore",
+    "description": "GitHub gitignore: Lithium.gitignore",
     "body": [
       "libraries/*",
       "resources/tmp/*",
-      "",
       "$0"
     ]
   },
   "Use Lua.gitignore": {
     "prefix": "Lua.gitignore",
+    "description": "GitHub gitignore: Lua.gitignore",
     "body": [
       "# Compiled Lua sources",
       "luac.out",
@@ -3510,12 +3318,12 @@
       "*.i*86",
       "*.x86_64",
       "*.hex",
-      "",
       "$0"
     ]
   },
   "Use Luau.gitignore": {
     "prefix": "Luau.gitignore",
+    "description": "GitHub gitignore: Luau.gitignore",
     "body": [
       "# A fast, small, safe, gradually typed embeddable scripting language derived from Lua",
       "#",
@@ -3531,12 +3339,12 @@
       "",
       "# Time trace",
       "trace.json",
-      "",
       "$0"
     ]
   },
   "Use Magento.gitignore": {
     "prefix": "Magento.gitignore",
+    "description": "GitHub gitignore: Magento.gitignore",
     "body": [
       "#--------------------------#",
       "# Magento Default Files    #",
@@ -3582,12 +3390,12 @@
       "!/var/package",
       "/var/package/*",
       "!/var/package/*.xml",
-      "",
       "$0"
     ]
   },
   "Use Maven.gitignore": {
     "prefix": "Maven.gitignore",
+    "description": "GitHub gitignore: Maven.gitignore",
     "body": [
       "target/",
       "pom.xml.tag",
@@ -3606,12 +3414,12 @@
       ".project",
       "# JDT-specific (Eclipse Java Development Tools)",
       ".classpath",
-      "",
       "$0"
     ]
   },
   "Use Mercury.gitignore": {
     "prefix": "Mercury.gitignore",
+    "description": "GitHub gitignore: Mercury.gitignore",
     "body": [
       "Mercury/",
       "Mercury.modules",
@@ -3626,12 +3434,12 @@
       "*.beams",
       "*.d",
       "*.c_date",
-      "",
       "$0"
     ]
   },
   "Use MetaProgrammingSystem.gitignore": {
     "prefix": "MetaProgrammingSystem.gitignore",
+    "description": "GitHub gitignore: MetaProgrammingSystem.gitignore",
     "body": [
       "workspace.xml",
       "junitvmwatcher*.properties",
@@ -3649,12 +3457,42 @@
       "test_gen.caches",
       "TEST-*.xml",
       "junit*.properties",
+      "$0"
+    ]
+  },
+  "Use ModelSim.gitignore": {
+    "prefix": "ModelSim.gitignore",
+    "description": "GitHub gitignore: ModelSim.gitignore",
+    "body": [
+      "# ignore ModelSim generated files and directories (temp files and so on)",
+      "[_@]*",
       "",
+      "# ignore compilation output of ModelSim",
+      "*.mti",
+      "*.dat",
+      "*.dbs",
+      "*.psm",
+      "*.bak",
+      "*.cmp",
+      "*.jpg",
+      "*.html",
+      "*.bsf",
+      "",
+      "# ignore simulation output of ModelSim",
+      "wlf*",
+      "*.wlf",
+      "*.vstf",
+      "*.ucdb",
+      "cov*/",
+      "transcript*",
+      "sc_dpiheader.h",
+      "vsim.dbg",
       "$0"
     ]
   },
   "Use Modelica.gitignore": {
     "prefix": "Modelica.gitignore",
+    "description": "GitHub gitignore: Modelica.gitignore",
     "body": [
       "# Modelica - an object-oriented language for modeling of cyber-physical systems",
       "# https://modelica.org/",
@@ -3698,42 +3536,12 @@
       "stop",
       "success",
       "*.",
-      "",
-      "$0"
-    ]
-  },
-  "Use ModelSim.gitignore": {
-    "prefix": "ModelSim.gitignore",
-    "body": [
-      "# ignore ModelSim generated files and directories (temp files and so on)",
-      "[_@]*",
-      "",
-      "# ignore compilation output of ModelSim",
-      "*.mti",
-      "*.dat",
-      "*.dbs",
-      "*.psm",
-      "*.bak",
-      "*.cmp",
-      "*.jpg",
-      "*.html",
-      "*.bsf",
-      "",
-      "# ignore simulation output of ModelSim",
-      "wlf*",
-      "*.wlf",
-      "*.vstf",
-      "*.ucdb",
-      "cov*/",
-      "transcript*",
-      "sc_dpiheader.h",
-      "vsim.dbg",
-      "",
       "$0"
     ]
   },
   "Use MoonBit.gitignore": {
     "prefix": "MoonBit.gitignore",
+    "description": "GitHub gitignore: MoonBit.gitignore",
     "body": [
       "# Build System Artifacts",
       "",
@@ -3788,12 +3596,12 @@
       "*.exe",
       "# macOS debug symbol bundles.",
       "*.dSYM/",
-      "",
       "$0"
     ]
   },
   "Use Nanoc.gitignore": {
     "prefix": "Nanoc.gitignore",
+    "description": "GitHub gitignore: Nanoc.gitignore",
     "body": [
       "# For projects using Nanoc (http://nanoc.ws/)",
       "",
@@ -3805,12 +3613,12 @@
       "",
       "# Crash Log",
       "crash.log",
-      "",
       "$0"
     ]
   },
   "Use Nestjs.gitignore": {
     "prefix": "Nestjs.gitignore",
+    "description": "GitHub gitignore: Nestjs.gitignore",
     "body": [
       "# Nestjs specific",
       "/dist",
@@ -3836,19 +3644,24 @@
       "# temp directory",
       ".temp",
       ".tmp",
-      "",
       "$0"
     ]
   },
   "Use Nextjs.gitignore": {
     "prefix": "Nextjs.gitignore",
+    "description": "GitHub gitignore: Nextjs.gitignore",
     "body": [
       "# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.",
       "",
       "# dependencies",
       "/node_modules",
       "/.pnp",
-      ".pnp.js",
+      ".pnp.*",
+      ".yarn/*",
+      "!.yarn/patches",
+      "!.yarn/plugins",
+      "!.yarn/releases",
+      "!.yarn/versions",
       "",
       "# testing",
       "/coverage",
@@ -3868,6 +3681,7 @@
       "npm-debug.log*",
       "yarn-debug.log*",
       "yarn-error.log*",
+      ".pnpm-debug.log*",
       "",
       "# local env files",
       ".env*.local",
@@ -3880,21 +3694,27 @@
       "*.tsbuildinfo",
       "next-env.d.ts",
       "",
+      "# cache",
+      ".cache",
+      ".eslintcache",
+      ".turbo",
+      ".swc",
       "$0"
     ]
   },
   "Use Nim.gitignore": {
     "prefix": "Nim.gitignore",
+    "description": "GitHub gitignore: Nim.gitignore",
     "body": [
       "nimcache/",
       "nimblecache/",
       "htmldocs/",
-      "",
       "$0"
     ]
   },
   "Use Nix.gitignore": {
     "prefix": "Nix.gitignore",
+    "description": "GitHub gitignore: Nix.gitignore",
     "body": [
       "# Ignore build outputs from performing a nix-build or `nix build` command",
       "result",
@@ -3905,12 +3725,12 @@
       "",
       "# Ignore NixOS interactive test driver history",
       "**/.nixos-test-history",
-      "",
       "$0"
     ]
   },
   "Use Node.gitignore": {
     "prefix": "Node.gitignore",
+    "description": "GitHub gitignore: Node.gitignore",
     "body": [
       "# Logs",
       "logs",
@@ -3997,6 +3817,9 @@
       "dist",
       ".output",
       "",
+      "# NitroJS",
+      ".nitro/",
+      "",
       "# Gatsby files",
       ".cache/",
       "# Comment in the public line in if your project uses Gatsby and not Next.js",
@@ -4056,11 +3879,68 @@
       "vite.config.ts.timestamp-*",
       ".vite/",
       "",
+      "# Astro generated types",
+      ".astro/",
+      "",
+      "# Turbo Repo (https://turborepo.dev/)",
+      ".turbo",
+      "",
+      "# Nx (https://nx.dev/)",
+      ".nx/cache",
+      ".nx/workspace-data",
+      ".nx/migrate-runs",
+      "$0"
+    ]
+  },
+  "Use OCaml.gitignore": {
+    "prefix": "OCaml.gitignore",
+    "description": "GitHub gitignore: OCaml.gitignore",
+    "body": [
+      "*.annot",
+      "*.cmo",
+      "*.cma",
+      "*.cmi",
+      "*.a",
+      "*.o",
+      "*.cmx",
+      "*.cmxs",
+      "*.cmxa",
+      "",
+      "# Files containing detailed information about the compilation (generated",
+      "# by `ocamlc`/`ocamlopt` when invoked using the option `-bin-annot`).",
+      "# These files are typically useful for code inspection tools",
+      "# (e.g. Merlin).",
+      "*.cmt",
+      "*.cmti",
+      "",
+      "# Conflict explanations generated by menhir --explain",
+      "*.conflicts",
+      "",
+      "# ocamlbuild and Dune default working directory",
+      "_build/",
+      "",
+      "# ocamlbuild targets",
+      "*.byte",
+      "*.native",
+      "",
+      "# oasis generated files",
+      "setup.data",
+      "setup.log",
+      "",
+      "# Merlin configuring file for Vim and Emacs",
+      ".merlin",
+      "",
+      "# Dune generated files",
+      "*.install",
+      "",
+      "# Local OPAM switch",
+      "_opam/",
       "$0"
     ]
   },
   "Use Objective-C.gitignore": {
     "prefix": "Objective-C.gitignore",
+    "description": "GitHub gitignore: Objective-C.gitignore",
     "body": [
       "# Xcode",
       "#",
@@ -4106,55 +3986,12 @@
       "fastlane/Preview.html",
       "fastlane/screenshots/**/*.png",
       "fastlane/test_output",
-      "",
-      "$0"
-    ]
-  },
-  "Use OCaml.gitignore": {
-    "prefix": "OCaml.gitignore",
-    "body": [
-      "*.annot",
-      "*.cmo",
-      "*.cma",
-      "*.cmi",
-      "*.a",
-      "*.o",
-      "*.cmx",
-      "*.cmxs",
-      "*.cmxa",
-      "",
-      "# Files containing detailed information about the compilation (generated",
-      "# by `ocamlc`/`ocamlopt` when invoked using the option `-bin-annot`).",
-      "# These files are typically useful for code inspection tools",
-      "# (e.g. Merlin).",
-      "*.cmt",
-      "*.cmti",
-      "",
-      "# ocamlbuild and Dune default working directory",
-      "_build/",
-      "",
-      "# ocamlbuild targets",
-      "*.byte",
-      "*.native",
-      "",
-      "# oasis generated files",
-      "setup.data",
-      "setup.log",
-      "",
-      "# Merlin configuring file for Vim and Emacs",
-      ".merlin",
-      "",
-      "# Dune generated files",
-      "*.install",
-      "",
-      "# Local OPAM switch",
-      "_opam/",
-      "",
       "$0"
     ]
   },
   "Use Opa.gitignore": {
     "prefix": "Opa.gitignore",
+    "description": "GitHub gitignore: Opa.gitignore",
     "body": [
       "_build",
       "_tracks",
@@ -4169,12 +4006,12 @@
       "*.api-txt",
       "*.exe",
       "*.log",
-      "",
       "$0"
     ]
   },
   "Use OpenCart.gitignore": {
     "prefix": "OpenCart.gitignore",
+    "description": "GitHub gitignore: OpenCart.gitignore",
     "body": [
       ".htaccess",
       "/config.php",
@@ -4196,12 +4033,12 @@
       "vqmod/vqcache/*",
       "vqmod/checked.cache",
       "vqmod/mods.cache",
-      "",
       "$0"
     ]
   },
   "Use OracleForms.gitignore": {
     "prefix": "OracleForms.gitignore",
+    "description": "GitHub gitignore: OracleForms.gitignore",
     "body": [
       "# Compiled Form Modules",
       "*.fmx",
@@ -4211,12 +4048,12 @@
       "",
       "# Compiled Pre-Linked Libraries",
       "*.plx",
-      "",
       "$0"
     ]
   },
   "Use Packer.gitignore": {
     "prefix": "Packer.gitignore",
+    "description": "GitHub gitignore: Packer.gitignore",
     "body": [
       "# Cache objects",
       "packer_cache/",
@@ -4234,14 +4071,13 @@
       "",
       "# For built boxes",
       "*.box",
-      "",
       "$0"
     ]
   },
   "Use Perl.gitignore": {
     "prefix": "Perl.gitignore",
+    "description": "GitHub gitignore: Perl.gitignore",
     "body": [
-      "!Build/",
       ".last_cover_stats",
       "/META.yml",
       "/META.json",
@@ -4262,6 +4098,7 @@
       "# Module::Build",
       "_build/",
       "Build",
+      "!Build/",
       "Build.bat",
       "",
       "# Module::Install",
@@ -4282,21 +4119,21 @@
       "/.carmel/",
       "# cpanfile.snapshot should generally be ignored for library code, otherwise included",
       "# cpanfile.snapshot",
-      "",
       "$0"
     ]
   },
   "Use Phalcon.gitignore": {
     "prefix": "Phalcon.gitignore",
+    "description": "GitHub gitignore: Phalcon.gitignore",
     "body": [
       "/cache/",
       "/config/development/",
-      "",
       "$0"
     ]
   },
   "Use PlayFramework.gitignore": {
     "prefix": "PlayFramework.gitignore",
+    "description": "GitHub gitignore: PlayFramework.gitignore",
     "body": [
       "# Ignore Play! working directory #",
       "bin/",
@@ -4314,12 +4151,12 @@
       "*.eml",
       "/dist/",
       ".cache",
-      "",
       "$0"
     ]
   },
   "Use Plone.gitignore": {
     "prefix": "Plone.gitignore",
+    "description": "GitHub gitignore: Plone.gitignore",
     "body": [
       "*.pyc",
       "*.pyo",
@@ -4339,12 +4176,12 @@
       "parts/",
       "dist/",
       "var/",
-      "",
       "$0"
     ]
   },
   "Use Prestashop.gitignore": {
     "prefix": "Prestashop.gitignore",
+    "description": "GitHub gitignore: Prestashop.gitignore",
     "body": [
       "# Cache, temp and personal files",
       "",
@@ -4352,7 +4189,11 @@
       "*.log",
       "",
       "# Cache",
-      "/cache/*",
+      "/cache/**",
+      "# Let Git reach the listed files while skipping deeper generated directories.",
+      "!/cache/*/",
+      "!/cache/smarty/cache/",
+      "!/cache/smarty/compile/",
       "!/cache/.htaccess",
       "!/cache/cachefs/index.php",
       "!/cache/deprecated.txt",
@@ -4418,7 +4259,6 @@
       "/composer.lock",
       "*.hot-update.js",
       "*.hot-update.json",
-      "",
       "",
       "/admin-dev/autoupgrade/*",
       "!/admin-dev/autoupgrade/index.php",
@@ -4518,12 +4358,12 @@
       "!var/SymfonyRequirements.php",
       "/vendor/",
       "/web/bundles/",
-      "",
       "$0"
     ]
   },
   "Use Processing.gitignore": {
     "prefix": "Processing.gitignore",
+    "description": "GitHub gitignore: Processing.gitignore",
     "body": [
       ".DS_Store",
       "applet",
@@ -4535,12 +4375,12 @@
       "application.windows64",
       "application.macosx",
       "out",
-      "",
       "$0"
     ]
   },
   "Use PureScript.gitignore": {
     "prefix": "PureScript.gitignore",
+    "description": "GitHub gitignore: PureScript.gitignore",
     "body": [
       "# Dependencies",
       ".psci_modules",
@@ -4551,12 +4391,12 @@
       "# Generated files",
       ".psci",
       "output",
-      "",
       "$0"
     ]
   },
   "Use Python.gitignore": {
     "prefix": "Python.gitignore",
+    "description": "GitHub gitignore: Python.gitignore",
     "body": [
       "# Byte-compiled / optimized / DLL files",
       "__pycache__/",
@@ -4621,6 +4461,8 @@
       "local_settings.py",
       "db.sqlite3",
       "db.sqlite3-journal",
+      "db.sqlite3-wal",
+      "db.sqlite3-shm",
       "",
       "# Flask stuff:",
       "instance/",
@@ -4655,7 +4497,7 @@
       "#   install all needed dependencies.",
       "# Pipfile.lock",
       "",
-      "# UV",
+      "# uv",
       "#   Similar to Pipfile.lock, it is generally recommended to include uv.lock in version control.",
       "#   This is especially recommended for binary packages to ensure reproducibility, and is more",
       "#   commonly ignored for libraries.",
@@ -4719,6 +4561,9 @@
       "env.bak/",
       "venv.bak/",
       "",
+      "# Conda environments",
+      "conda-meta/",
+      "",
       "# Spyder project settings",
       ".spyderproject",
       ".spyproject",
@@ -4726,7 +4571,7 @@
       "# Rope project settings",
       ".ropeproject",
       "",
-      "# mkdocs documentation",
+      "# mkdocs/Zensical documentation",
       "/site",
       "",
       "# mypy",
@@ -4778,24 +4623,24 @@
       "",
       "# Streamlit",
       ".streamlit/secrets.toml",
-      "",
       "$0"
     ]
   },
   "Use Qooxdoo.gitignore": {
     "prefix": "Qooxdoo.gitignore",
+    "description": "GitHub gitignore: Qooxdoo.gitignore",
     "body": [
       "cache",
       "cache-downloads",
       "inspector",
       "api",
       "source/inspector.html",
-      "",
       "$0"
     ]
   },
   "Use Qt.gitignore": {
     "prefix": "Qt.gitignore",
+    "description": "GitHub gitignore: Qt.gitignore",
     "body": [
       "# C++ objects and libs",
       "*.slo",
@@ -4853,12 +4698,132 @@
       "*creator.user*",
       "",
       "*_qmlcache.qrc",
+      "$0"
+    ]
+  },
+  "Use R.gitignore": {
+    "prefix": "R.gitignore",
+    "description": "GitHub gitignore: R.gitignore",
+    "body": [
+      "# History files",
+      ".Rhistory",
+      ".Rapp.history",
       "",
+      "# Session Data files",
+      ".RData",
+      ".RDataTmp",
+      "",
+      "# User-specific files",
+      ".Ruserdata",
+      "",
+      "# Example code in package build process",
+      "*-Ex.R",
+      "",
+      "# Output files from R CMD build",
+      "/*.tar.gz",
+      "",
+      "# Output files from R CMD check",
+      "/*.Rcheck/",
+      "",
+      "# RStudio files",
+      ".Rproj.user/",
+      "",
+      "# produced vignettes",
+      "vignettes/*.html",
+      "vignettes/*.pdf",
+      "",
+      "# OAuth2 token, see https://github.com/hadley/httr/releases/tag/v0.3",
+      ".httr-oauth",
+      "",
+      "# knitr and R markdown default cache directories",
+      "*_cache/",
+      "/cache/",
+      "",
+      "# Temporary files created by R markdown",
+      "*.utf8.md",
+      "*.knit.md",
+      "",
+      "# R Environment Variables",
+      ".Renviron",
+      ".env",
+      "",
+      "# pkgdown site",
+      "docs/",
+      "",
+      "# translation temp files",
+      "po/*~",
+      "",
+      "# RStudio Connect folder",
+      "rsconnect/",
+      "",
+      "# compiled code",
+      "src/*.o",
+      "src/*.so",
+      "src/*.dll",
+      "$0"
+    ]
+  },
+  "Use ROS.gitignore": {
+    "prefix": "ROS.gitignore",
+    "description": "GitHub gitignore: ROS.gitignore",
+    "body": [
+      "devel/",
+      "logs/",
+      "build/",
+      "bin/",
+      "lib/",
+      "msg_gen/",
+      "srv_gen/",
+      "msg/*Action.msg",
+      "msg/*ActionFeedback.msg",
+      "msg/*ActionGoal.msg",
+      "msg/*ActionResult.msg",
+      "msg/*Feedback.msg",
+      "msg/*Goal.msg",
+      "msg/*Result.msg",
+      "msg/_*.py",
+      "build_isolated/",
+      "devel_isolated/",
+      "",
+      "# Generated by dynamic reconfigure",
+      "*.cfgc",
+      "/cfg/cpp/",
+      "/cfg/*.py",
+      "",
+      "# Ignore generated docs",
+      "*.dox",
+      "*.wikidoc",
+      "",
+      "# eclipse stuff",
+      ".project",
+      ".cproject",
+      "",
+      "# qcreator stuff",
+      "CMakeLists.txt.user",
+      "",
+      "srv/_*.py",
+      "*.pcd",
+      "*.pyc",
+      "qtcreator-*",
+      "*.user",
+      "",
+      "/planning/cfg",
+      "/planning/docs",
+      "/planning/src",
+      "",
+      "*~",
+      "",
+      "# Emacs",
+      ".#*",
+      "",
+      "# Catkin custom files",
+      "CATKIN_IGNORE",
       "$0"
     ]
   },
   "Use Racket.gitignore": {
     "prefix": "Racket.gitignore",
+    "description": "GitHub gitignore: Racket.gitignore",
     "body": [
       ".DS_Store",
       "compiled/",
@@ -4867,16 +4832,16 @@
       "*.bak",
       "\\\\#*",
       ".\\\\#*",
-      "",
       "$0"
     ]
   },
   "Use Rails.gitignore": {
     "prefix": "Rails.gitignore",
+    "description": "GitHub gitignore: Rails.gitignore",
     "body": [
       "*.rbc",
       "capybara-*.html",
-      ".rspec",
+      ".rspec-local",
       "/db/*.sqlite3",
       "/db/*.sqlite3-journal",
       "/db/*.sqlite3-[0-9]*",
@@ -4943,12 +4908,12 @@
       "/storage/*",
       "!/storage/.keep",
       "/public/uploads",
-      "",
       "$0"
     ]
   },
   "Use Raku.gitignore": {
     "prefix": "Raku.gitignore",
+    "description": "GitHub gitignore: Raku.gitignore",
     "body": [
       "# Gitignore for Raku (https://raku.org)",
       "# As part of https://github.com/github/gitignore",
@@ -4956,79 +4921,22 @@
       "# precompiled files",
       ".precomp",
       "lib/.precomp",
-      "",
       "$0"
     ]
   },
   "Use ReScript.gitignore": {
     "prefix": "ReScript.gitignore",
+    "description": "GitHub gitignore: ReScript.gitignore",
     "body": [
       "/node_modules/",
       "/lib/",
       ".bsb.lock",
-      "",
-      "$0"
-    ]
-  },
-  "Use R.gitignore": {
-    "prefix": "R.gitignore",
-    "body": [
-      "# History files",
-      ".Rhistory",
-      ".Rapp.history",
-      "",
-      "# Session Data files",
-      ".RData",
-      ".RDataTmp",
-      "",
-      "# User-specific files",
-      ".Ruserdata",
-      "",
-      "# Example code in package build process",
-      "*-Ex.R",
-      "",
-      "# Output files from R CMD build",
-      "/*.tar.gz",
-      "",
-      "# Output files from R CMD check",
-      "/*.Rcheck/",
-      "",
-      "# RStudio files",
-      ".Rproj.user/",
-      "",
-      "# produced vignettes",
-      "vignettes/*.html",
-      "vignettes/*.pdf",
-      "",
-      "# OAuth2 token, see https://github.com/hadley/httr/releases/tag/v0.3",
-      ".httr-oauth",
-      "",
-      "# knitr and R markdown default cache directories",
-      "*_cache/",
-      "/cache/",
-      "",
-      "# Temporary files created by R markdown",
-      "*.utf8.md",
-      "*.knit.md",
-      "",
-      "# R Environment Variables",
-      ".Renviron",
-      ".env",
-      "",
-      "# pkgdown site",
-      "docs/",
-      "",
-      "# translation temp files",
-      "po/*~",
-      "",
-      "# RStudio Connect folder",
-      "rsconnect/",
-      "",
       "$0"
     ]
   },
   "Use RhodesRhomobile.gitignore": {
     "prefix": "RhodesRhomobile.gitignore",
+    "description": "GitHub gitignore: RhodesRhomobile.gitignore",
     "body": [
       "rholog-*",
       "sim-*",
@@ -5039,70 +4947,12 @@
       "bin/*.ap_",
       "*.o",
       "*.jar",
-      "",
-      "$0"
-    ]
-  },
-  "Use ROS.gitignore": {
-    "prefix": "ROS.gitignore",
-    "body": [
-      "devel/",
-      "logs/",
-      "build/",
-      "bin/",
-      "lib/",
-      "msg_gen/",
-      "srv_gen/",
-      "msg/*Action.msg",
-      "msg/*ActionFeedback.msg",
-      "msg/*ActionGoal.msg",
-      "msg/*ActionResult.msg",
-      "msg/*Feedback.msg",
-      "msg/*Goal.msg",
-      "msg/*Result.msg",
-      "msg/_*.py",
-      "build_isolated/",
-      "devel_isolated/",
-      "",
-      "# Generated by dynamic reconfigure",
-      "*.cfgc",
-      "/cfg/cpp/",
-      "/cfg/*.py",
-      "",
-      "# Ignore generated docs",
-      "*.dox",
-      "*.wikidoc",
-      "",
-      "# eclipse stuff",
-      ".project",
-      ".cproject",
-      "",
-      "# qcreator stuff",
-      "CMakeLists.txt.user",
-      "",
-      "srv/_*.py",
-      "*.pcd",
-      "*.pyc",
-      "qtcreator-*",
-      "*.user",
-      "",
-      "/planning/cfg",
-      "/planning/docs",
-      "/planning/src",
-      "",
-      "*~",
-      "",
-      "# Emacs",
-      ".#*",
-      "",
-      "# Catkin custom files",
-      "CATKIN_IGNORE",
-      "",
       "$0"
     ]
   },
   "Use Ruby.gitignore": {
     "prefix": "Ruby.gitignore",
+    "description": "GitHub gitignore: Ruby.gitignore",
     "body": [
       "*.gem",
       "*.rbc",
@@ -5160,12 +5010,12 @@
       "",
       "# Used by RuboCop. Remote config files pulled in from inherit_from directive.",
       "# .rubocop-https?--*",
-      "",
       "$0"
     ]
   },
   "Use Rust.gitignore": {
     "prefix": "Rust.gitignore",
+    "description": "GitHub gitignore: Rust.gitignore",
     "body": [
       "# Generated by Cargo",
       "# will have compiled files and executables",
@@ -5191,14 +5041,74 @@
       "#  and can be added to the global gitignore or merged into this file.  For a more nuclear",
       "#  option (not recommended) you can uncomment the following to ignore the entire idea folder.",
       "#.idea/",
+      "$0"
+    ]
+  },
+  "Use Rux.gitignore": {
+    "prefix": "Rux.gitignore",
+    "description": "GitHub gitignore: Rux.gitignore",
+    "body": [
+      "# Rux build outputs",
+      "Bin/",
+      "Temp/",
+      "$0"
+    ]
+  },
+  "Use SCons.gitignore": {
+    "prefix": "SCons.gitignore",
+    "description": "GitHub gitignore: SCons.gitignore",
+    "body": [
+      "# for projects that use SCons for building: https://www.scons.org/",
+      ".sconsign.dblite",
       "",
+      "# When configure fails, SCons outputs these",
+      "config.log",
+      ".sconf_temp",
+      "$0"
+    ]
+  },
+  "Use SSDT-sqlproj.gitignore": {
+    "prefix": "SSDT-sqlproj.gitignore",
+    "description": "GitHub gitignore: SSDT-sqlproj.gitignore",
+    "body": [
+      "## Ignore Visual Studio SSDT sqlproj specific temporary files, build results, etc",
+      "##",
+      "##",
+      "## Get latest from https://github.com/github/gitignore/blob/master/SSDT-sqlproj.gitignore",
+      "# Build output",
+      "bin/",
+      "obj/",
+      "",
+      "# DACPAC files",
+      "*.dacpac",
+      "",
+      "# Publish profiles (optional, if environment-specific)",
+      "*.publish.xml",
+      "",
+      "# SQL Server debug files",
+      "*.dbmdl",
+      "*.sqlcmdvars",
+      "",
+      "# Visual Studio settings",
+      ".vs/",
+      "",
+      "# User-specific files",
+      "*.user",
+      "*.suo",
+      "*.userosscache",
+      "*.sln.docstates",
+      "",
+      "# Backup files",
+      "*.bak",
+      "*.log",
       "$0"
     ]
   },
   "Use Salesforce.gitignore": {
     "prefix": "Salesforce.gitignore",
+    "description": "GitHub gitignore: Salesforce.gitignore",
     "body": [
-      "# This file is used for Git repositories to specify intentionally untracked files that Git should ignore. ",
+      "# This file is used for Git repositories to specify intentionally untracked files that Git should ignore.",
       "# If you are not using git, you can delete this file. For more information see: https://git-scm.com/docs/gitignore",
       "# For useful gitignore templates see: https://github.com/github/gitignore",
       "",
@@ -5237,23 +5147,23 @@
       "",
       "# Local environment variables",
       ".env",
-      "",
       "$0"
     ]
   },
   "Use Sass.gitignore": {
     "prefix": "Sass.gitignore",
+    "description": "GitHub gitignore: Sass.gitignore",
     "body": [
       ".sass-cache/",
       "*.css.map",
       "*.sass.map",
       "*.scss.map",
-      "",
       "$0"
     ]
   },
   "Use Scala.gitignore": {
     "prefix": "Scala.gitignore",
+    "description": "GitHub gitignore: Scala.gitignore",
     "body": [
       "*.class",
       "*.tasty",
@@ -5261,12 +5171,12 @@
       "",
       "# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml",
       "hs_err_pid*",
-      "",
       "$0"
     ]
   },
   "Use Scheme.gitignore": {
     "prefix": "Scheme.gitignore",
+    "description": "GitHub gitignore: Scheme.gitignore",
     "body": [
       "*.ss~",
       "*.ss#*",
@@ -5275,25 +5185,12 @@
       "*.scm~",
       "*.scm#*",
       ".#*.scm",
-      "",
-      "$0"
-    ]
-  },
-  "Use SCons.gitignore": {
-    "prefix": "SCons.gitignore",
-    "body": [
-      "# for projects that use SCons for building: http://http://www.scons.org/",
-      ".sconsign.dblite",
-      "",
-      "# When configure fails, SCons outputs these",
-      "config.log",
-      ".sconf_temp",
-      "",
       "$0"
     ]
   },
   "Use Scrivener.gitignore": {
     "prefix": "Scrivener.gitignore",
+    "description": "GitHub gitignore: Scrivener.gitignore",
     "body": [
       "*/Files/binder.autosave",
       "*/Files/binder.backup",
@@ -5303,12 +5200,12 @@
       "*/Files/Data/docs.checksum",
       "*/QuickLook/",
       "*/Settings/ui.plist",
-      "",
       "$0"
     ]
   },
   "Use Sdcc.gitignore": {
     "prefix": "Sdcc.gitignore",
+    "description": "GitHub gitignore: Sdcc.gitignore",
     "body": [
       "# SDCC stuff",
       "*.lnk",
@@ -5318,12 +5215,12 @@
       "*.rel",
       "*.rst",
       "*.sym",
-      "",
       "$0"
     ]
   },
   "Use SeamGen.gitignore": {
     "prefix": "SeamGen.gitignore",
+    "description": "GitHub gitignore: SeamGen.gitignore",
     "body": [
       "/bootstrap/data",
       "/bootstrap/tmp",
@@ -5351,20 +5248,20 @@
       "# on StackOverflow.com:",
       "# http://stackoverflow.com/questions/4176687",
       "# /what-is-the-recommended-source-control-ignore-pattern-for-seam-projects",
-      "",
       "$0"
     ]
   },
   "Use SketchUp.gitignore": {
     "prefix": "SketchUp.gitignore",
+    "description": "GitHub gitignore: SketchUp.gitignore",
     "body": [
       "*.skb",
-      "",
       "$0"
     ]
   },
   "Use Smalltalk.gitignore": {
     "prefix": "Smalltalk.gitignore",
+    "description": "GitHub gitignore: Smalltalk.gitignore",
     "body": [
       "# changes file",
       "*.changes",
@@ -5397,34 +5294,12 @@
       "# Metacello-github cache",
       "/github-cache",
       "github-*.zip",
-      "",
-      "$0"
-    ]
-  },
-  "Use Solidity-Remix.gitignore": {
-    "prefix": "Solidity-Remix.gitignore",
-    "body": [
-      "# Remix compiler artifacts",
-      "**/artifacts/",
-      "**/artifacts/**",
-      "",
-      "# Remix plugin state folders",
-      "deps/",
-      "states/",
-      "",
-      "# Debug info",
-      "*.dbg.json",
-      "*.tsbuildinfo",
-      "",
-      "# Optional",
-      ".env",
-      ".env.local",
-      "",
       "$0"
     ]
   },
   "Use SolidWorks.gitignore": {
     "prefix": "SolidWorks.gitignore",
+    "description": "GitHub gitignore: SolidWorks.gitignore",
     "body": [
       "# gitignore file for a SolidWorks project",
       "",
@@ -5446,49 +5321,34 @@
       "",
       "# Cache of simulation results",
       "/simulation_results/",
-      "",
       "$0"
     ]
   },
-  "Use SSDT-sqlproj.gitignore": {
-    "prefix": "SSDT-sqlproj.gitignore",
+  "Use Solidity-Remix.gitignore": {
+    "prefix": "Solidity-Remix.gitignore",
+    "description": "GitHub gitignore: Solidity-Remix.gitignore",
     "body": [
-      "## Ignore Visual Studio SSDT sqlproj specific temporary files, build results, etc",
-      "##",
-      "##",
-      "## Get latest from https://github.com/github/gitignore/blob/master/SSDT-sqlproj.gitignore",
-      "# Build output",
-      "bin/",
-      "obj/",
+      "# Remix compiler artifacts",
+      "**/artifacts/",
+      "**/artifacts/**",
       "",
-      "# DACPAC files",
-      "*.dacpac",
+      "# Remix plugin state folders",
+      "deps/",
+      "states/",
       "",
-      "# Publish profiles (optional, if environment-specific)",
-      "*.publish.xml",
+      "# Debug info",
+      "*.dbg.json",
+      "*.tsbuildinfo",
       "",
-      "# SQL Server debug files",
-      "*.dbmdl",
-      "*.sqlcmdvars",
-      "",
-      "# Visual Studio settings",
-      ".vs/",
-      "",
-      "# User-specific files",
-      "*.user",
-      "*.suo",
-      "*.userosscache",
-      "*.sln.docstates",
-      "",
-      "# Backup files",
-      "*.bak",
-      "*.log",
-      "",
+      "# Optional",
+      ".env",
+      ".env.local",
       "$0"
     ]
   },
   "Use Stella.gitignore": {
     "prefix": "Stella.gitignore",
+    "description": "GitHub gitignore: Stella.gitignore",
     "body": [
       "# Atari 2600 (Stella) support for multiple assemblers",
       "# - DASM",
@@ -5502,12 +5362,12 @@
       "",
       "# Add in special Atari 7800-based binaries for good measure",
       "*.a78",
-      "",
       "$0"
     ]
   },
   "Use SugarCRM.gitignore": {
     "prefix": "SugarCRM.gitignore",
+    "description": "GitHub gitignore: SugarCRM.gitignore",
     "body": [
       "## SugarCRM",
       "# Ignore custom .htaccess stuff.",
@@ -5536,12 +5396,12 @@
       "/upload/*",
       "!/upload/index.html",
       "/upload_backup/",
-      "",
       "$0"
     ]
   },
   "Use Swift.gitignore": {
     "prefix": "Swift.gitignore",
+    "description": "GitHub gitignore: Swift.gitignore",
     "body": [
       "# Xcode",
       "#",
@@ -5605,12 +5465,12 @@
       "fastlane/Preview.html",
       "fastlane/screenshots/**/*.png",
       "fastlane/test_output",
-      "",
       "$0"
     ]
   },
   "Use Symfony.gitignore": {
     "prefix": "Symfony.gitignore",
+    "description": "GitHub gitignore: Symfony.gitignore",
     "body": [
       "# Cache and logs (Symfony2)",
       "/app/cache/*",
@@ -5664,12 +5524,12 @@
       "",
       "# Embedded web-server pid file",
       "/.web-server-pid",
-      "",
       "$0"
     ]
   },
   "Use SymphonyCMS.gitignore": {
     "prefix": "SymphonyCMS.gitignore",
+    "description": "GitHub gitignore: SymphonyCMS.gitignore",
     "body": [
       "manifest/cache/",
       "manifest/logs/",
@@ -5677,84 +5537,12 @@
       "symphony/",
       "workspace/uploads/",
       "install-log.txt",
-      "",
-      "$0"
-    ]
-  },
-  "Use Terraform.gitignore": {
-    "prefix": "Terraform.gitignore",
-    "body": [
-      "# Local .terraform directories",
-      ".terraform/",
-      "",
-      "# .tfstate files",
-      "*.tfstate",
-      "*.tfstate.*",
-      "",
-      "# Crash log files",
-      "crash.log",
-      "crash.*.log",
-      "",
-      "# Exclude all .tfvars files, which are likely to contain sensitive data, such as",
-      "# password, private keys, and other secrets. These should not be part of version",
-      "# control as they are data points which are potentially sensitive and subject",
-      "# to change depending on the environment.",
-      "*.tfvars",
-      "*.tfvars.json",
-      "",
-      "# Ignore override files as they are usually used to override resources locally and so",
-      "# are not checked in",
-      "override.tf",
-      "override.tf.json",
-      "*_override.tf",
-      "*_override.tf.json",
-      "",
-      "# Ignore transient lock info files created by terraform apply",
-      ".terraform.tfstate.lock.info",
-      "",
-      "# Include override files you do wish to add to version control using negated pattern",
-      "# !example_override.tf",
-      "",
-      "# Include tfplan files to ignore the plan output of command: terraform plan -out=tfplan",
-      "# example: *tfplan*",
-      "",
-      "# Ignore CLI configuration files",
-      ".terraformrc",
-      "terraform.rc",
-      "",
-      "# Optional: ignore graph output files generated by `terraform graph`",
-      "# *.dot",
-      "",
-      "# Optional: ignore plan files saved before destroying Terraform configuration",
-      "# Uncomment the line below if you want to ignore planout files.",
-      "# planout",
-      "",
-      "$0"
-    ]
-  },
-  "Use TestComplete.gitignore": {
-    "prefix": "TestComplete.gitignore",
-    "body": [
-      "# Test Complete ignore files: https://support.smartbear.com/viewarticle/68002/",
-      "",
-      "# Tester-specific Settings",
-      "*.tcCFGExtender",
-      "*.tcLS",
-      "",
-      "# Type library declarations",
-      "*.tlb",
-      "",
-      "# Log files",
-      "*.tcLogs",
-      "",
-      "# Backup files",
-      "*.bak",
-      "",
       "$0"
     ]
   },
   "Use TeX.gitignore": {
     "prefix": "TeX.gitignore",
+    "description": "GitHub gitignore: TeX.gitignore",
     "body": [
       "## Core latex/pdflatex auxiliary files:",
       "*.aux",
@@ -5950,6 +5738,7 @@
       "# minted",
       "_minted*",
       "*.data.minted",
+      "*.errlog.minted",
       "*.pyg",
       "",
       "# morewrites",
@@ -6002,6 +5791,9 @@
       "",
       "# thmtools",
       "*.loe",
+      "",
+      "# thumbs",
+      "*.tmb",
       "",
       "# TikZ & PGF",
       "*.dpth",
@@ -6068,7 +5860,7 @@
       "*.tps",
       "",
       "# auto folder when using emacs and auctex",
-      "./auto/*",
+      "auto/*",
       "*.el",
       "",
       "# expex forward references with \\\\gathertags",
@@ -6087,12 +5879,84 @@
       "# option is specified. Footnotes are the stored in a file with suffix Notes.bib.",
       "# Uncomment the next line to have this generated file ignored.",
       "#*Notes.bib",
+      "$0"
+    ]
+  },
+  "Use Terraform.gitignore": {
+    "prefix": "Terraform.gitignore",
+    "description": "GitHub gitignore: Terraform.gitignore",
+    "body": [
+      "# Local .terraform directories",
+      ".terraform/",
       "",
+      "# .tfstate files",
+      "*.tfstate",
+      "*.tfstate.*",
+      "",
+      "# Crash log files",
+      "crash.log",
+      "crash.*.log",
+      "",
+      "# Exclude all .tfvars files, which are likely to contain sensitive data, such as",
+      "# password, private keys, and other secrets. These should not be part of version",
+      "# control as they are data points which are potentially sensitive and subject",
+      "# to change depending on the environment.",
+      "*.tfvars",
+      "*.tfvars.json",
+      "",
+      "# Ignore override files as they are usually used to override resources locally and so",
+      "# are not checked in",
+      "override.tf",
+      "override.tf.json",
+      "*_override.tf",
+      "*_override.tf.json",
+      "",
+      "# Ignore transient lock info files created by terraform apply",
+      ".terraform.tfstate.lock.info",
+      "",
+      "# Include override files you do wish to add to version control using negated pattern",
+      "# !example_override.tf",
+      "",
+      "# Include tfplan files to ignore the plan output of command: terraform plan -out=tfplan",
+      "# example: *tfplan*",
+      "",
+      "# Ignore CLI configuration files",
+      ".terraformrc",
+      "terraform.rc",
+      "",
+      "# Optional: ignore graph output files generated by `terraform graph`",
+      "# *.dot",
+      "",
+      "# Optional: ignore plan files saved before destroying Terraform configuration",
+      "# Uncomment the line below if you want to ignore planout files.",
+      "# planout",
+      "$0"
+    ]
+  },
+  "Use TestComplete.gitignore": {
+    "prefix": "TestComplete.gitignore",
+    "description": "GitHub gitignore: TestComplete.gitignore",
+    "body": [
+      "# Test Complete ignore files: https://support.smartbear.com/viewarticle/68002/",
+      "",
+      "# Tester-specific Settings",
+      "*.tcCFGExtender",
+      "*.tcLS",
+      "",
+      "# Type library declarations",
+      "*.tlb",
+      "",
+      "# Log files",
+      "*.tcLogs",
+      "",
+      "# Backup files",
+      "*.bak",
       "$0"
     ]
   },
   "Use Textpattern.gitignore": {
     "prefix": "Textpattern.gitignore",
+    "description": "GitHub gitignore: Textpattern.gitignore",
     "body": [
       ".htaccess",
       "css.php",
@@ -6105,12 +5969,41 @@
       "textpattern/",
       "HISTORY.txt",
       "README.txt",
+      "$0"
+    ]
+  },
+  "Use TouchDesigner.gitignore": {
+    "prefix": "TouchDesigner.gitignore",
+    "description": "GitHub gitignore: TouchDesigner.gitignore",
+    "body": [
+      "# Backups",
+      "**/Backup/",
       "",
+      "# Autosaves",
+      "**/CrashAutoSave.*",
+      "*.dmp",
+      "",
+      "# TouchDesigner import cache",
+      "**/TDImportCache/",
+      "",
+      "# Logs",
+      "*.log",
+      "**/logs/",
+      "",
+      "# Increment files on save",
+      "**/*.*.toe",
+      "*Autosave*.toe",
+      "",
+      "# Python / build artifacts",
+      "__pycache__/",
+      "*.pyc",
+      "*.pyo",
       "$0"
     ]
   },
   "Use TurboGears2.gitignore": {
     "prefix": "TurboGears2.gitignore",
+    "description": "GitHub gitignore: TurboGears2.gitignore",
     "body": [
       "*.py[co]",
       "",
@@ -6132,12 +6025,12 @@
       "# Unit test / coverage reports",
       ".coverage",
       ".tox",
-      "",
       "$0"
     ]
   },
   "Use TwinCAT3.gitignore": {
     "prefix": "TwinCAT3.gitignore",
+    "description": "GitHub gitignore: TwinCAT3.gitignore",
     "body": [
       "### TwinCAT3 ###",
       "# website: https://www.beckhoff.com/twincat3/",
@@ -6169,7 +6062,6 @@
       "*.xti.bak",
       "*.xti.bk?",
       "*.xti.orig",
-      "*.xtv",
       "*.xtv.bak",
       "*.xtv.bk?",
       "*.xt?.bk?",
@@ -6186,7 +6078,6 @@
       "**/_Deployment/",
       "**/_Repository/",
       "",
-      "",
       "# To include a specific library directory (i.e. third party/custom libs),",
       "# use pattern `!/**/_Libraries/<directory name>/` i.e. `!/**/_Libraries/www.tcunit.org/`",
       "#",
@@ -6199,12 +6090,12 @@
       "",
       "# TwinCAT Measurement",
       "*.vsm",
-      "",
       "$0"
     ]
   },
   "Use Typo3.gitignore": {
     "prefix": "Typo3.gitignore",
+    "description": "GitHub gitignore: Typo3.gitignore",
     "body": [
       "## TYPO3 v6.2",
       "# Ignore several upload and file directories.",
@@ -6229,12 +6120,12 @@
       "/index.php",
       "# Ignore temp directory.",
       "/typo3temp/",
-      "",
       "$0"
     ]
   },
   "Use Unity.gitignore": {
     "prefix": "Unity.gitignore",
+    "description": "GitHub gitignore: Unity.gitignore",
     "body": [
       "# This .gitignore file should be placed at the root of your Unity project directory",
       "#",
@@ -6253,13 +6144,10 @@
       "/[Uu]ser[Ss]ettings/",
       "*.log",
       "",
-      "# By default unity supports Blender asset imports, *.blend1 blender files do not need to be commited to version control.",
-      "*.blend1",
-      "*.blend1.meta",
-      "",
-      "# MemoryCaptures can get excessive in size.",
+      "# Memory Profiler generated files",
+      "# MemoryCaptures can get excessive in size",
       "# They also could contain extremely sensitive data",
-      "/[Mm]emoryCaptures/",
+      "/[Mm]emory[Cc]aptures/",
       "",
       "# Recordings can get excessive in size",
       "/[Rr]ecordings/",
@@ -6296,6 +6184,7 @@
       "*.mdb",
       "*.opendb",
       "*.VC.db",
+      ".vsconfig",
       "",
       "# Unity3D generated meta files",
       "*.pidb.meta",
@@ -6306,11 +6195,16 @@
       "sysinfo.txt",
       "",
       "# Mono auto generated files",
+      ".dirstamp",
       "mono_crash.*",
+      "tmpinst-dir.stamp",
       "",
       "# Builds",
+      "/*_BackUpThisFolder_ButDontShipItWithYourGame/",
+      "/*_BurstDebugInformation_DoNotShip/",
       "*.apk",
       "*.aab",
+      "*.obb",
       "*.unitypackage",
       "*.unitypackage.meta",
       "*.app",
@@ -6318,39 +6212,65 @@
       "# Crashlytics generated file",
       "crashlytics-build.properties",
       "",
-      "# TestRunner generated files",
-      "InitTestScene*.unity*",
+      "# Blender generated backup files",
+      "/[Aa]ssets/**/*.blend1",
+      "/[Aa]ssets/**/*.blend1.meta",
+      "",
+      "# TouchDesigner generated cache files",
+      "/[Aa]ssets/**/TDImportCache/",
+      "/[Aa]ssets/**/TDImportCache.meta",
+      "",
+      "# Unity Crash Recovery generated files",
+      "/[Aa]ssets/_Recovery/",
+      "/[Aa]ssets/_Recovery.meta",
       "",
       "# Addressables default ignores, before user customizations",
-      "/ServerData",
-      "/[Aa]ssets/StreamingAssets/aa*",
-      "/[Aa]ssets/AddressableAssetsData/link.xml*",
-      "/[Aa]ssets/Addressables_Temp*",
       "# By default, Addressables content builds will generate addressables_content_state.bin",
       "# files in platform-specific subfolders, for example:",
       "# /Assets/AddressableAssetsData/OSX/addressables_content_state.bin",
-      "/[Aa]ssets/AddressableAssetsData/*/*.bin*",
+      "/[Aa]ssets/AddressableAssetsData/*/addressables_content_state.bin",
+      "/[Aa]ssets/AddressableAssetsData/*/addressables_content_state.bin.meta",
+      "/[Aa]ssets/AddressableAssetsData/link.xml",
+      "/[Aa]ssets/AddressableAssetsData/link.xml.meta",
+      "/[Aa]ssets/Addressables_Temp/",
+      "/[Aa]ssets/Addressables_Temp.meta",
+      "/[Aa]ssets/StreamingAssets/aa/",
+      "/[Aa]ssets/StreamingAssets/aa.meta",
+      "/ServerData/",
+      "",
+      "# EDM4U generated files",
+      "/[Aa]ssets/GeneratedLocalRepo/",
+      "/[Aa]ssets/GeneratedLocalRepo.meta",
+      "",
+      "# Android Gradle generated files",
+      "/[Aa]ssets/Plugins/Android/**/*.gradle.backup*",
+      "/[Aa]ssets/Plugins/Android/**/local.properties",
+      "",
+      "# Test Framework generated files",
+      "/[Aa]ssets/Resources/PerformanceTestRunInfo.json",
+      "/[Aa]ssets/Resources/PerformanceTestRunInfo.json.meta",
+      "/[Aa]ssets/Resources/PerformanceTestRunSettings.json",
+      "/[Aa]ssets/Resources/PerformanceTestRunSettings.json.meta",
+      "/[Aa]ssets/InitTestScene*.unity",
+      "/[Aa]ssets/InitTestScene*.unity.meta",
       "",
       "# Visual Scripting auto-generated files",
+      "/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers/",
+      "/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers.meta",
       "/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db",
       "/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db.meta",
-      "/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers",
-      "/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers.meta",
-      "",
-      "# Auto-generated scenes by play mode tests",
-      "/[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*",
       "",
       "# UI Toolkit auto generated files",
       "/UIElementsSchema/",
       "",
       "# Auto-generated cache in Assets folder",
       "/[Aa]ssets/[Ss]ceneDependencyCache*",
-      "",
       "$0"
     ]
   },
   "Use UnrealEngine.gitignore": {
     "prefix": "UnrealEngine.gitignore",
+    "description": "GitHub gitignore: UnrealEngine.gitignore",
     "body": [
       "# Visual Studio 2015 user specific files",
       ".vs/",
@@ -6389,6 +6309,7 @@
       "*.xcodeproj",
       "*.xcworkspace",
       "*.sln",
+      "*.slnx",
       "*.suo",
       "*.opensdf",
       "*.sdf",
@@ -6427,14 +6348,13 @@
       "",
       "# Cache files for the editor to use",
       "DerivedDataCache/*",
-      "",
       "$0"
     ]
   },
   "Use VBA.gitignore": {
     "prefix": "VBA.gitignore",
+    "description": "GitHub gitignore: VBA.gitignore",
     "body": [
-      "",
       "# Office temporary files",
       "~\\$*",
       "",
@@ -6474,12 +6394,24 @@
       "#*.[pP][oO][tT][mM]",
       "#*.[pP][pP][sS]",
       "#*.[pP][pP][sS][mM]",
+      "$0"
+    ]
+  },
+  "Use VVVV.gitignore": {
+    "prefix": "VVVV.gitignore",
+    "description": "GitHub gitignore: VVVV.gitignore",
+    "body": [
+      "# .v4p backup files",
+      "*~.xml",
       "",
+      "# Dynamic plugins .dll",
+      "bin/",
       "$0"
     ]
   },
   "Use VisualStudio.gitignore": {
     "prefix": "VisualStudio.gitignore",
+    "description": "GitHub gitignore: VisualStudio.gitignore",
     "body": [
       "## Ignore Visual Studio temporary files, build results, and",
       "## files generated by popular Visual Studio add-ons.",
@@ -6536,7 +6468,7 @@
       "# (https://github.com/github/gitignore/pull/3736)",
       "#!**/[Bb]in/*.refresh",
       "",
-      "# Visual Studio 2015/2017 cache/options directory",
+      "# Cache/options directory generated by Visual Studio since 2015",
       ".vs/",
       "# Uncomment if you have tasks that create the project's static files in wwwroot",
       "#wwwroot/",
@@ -6581,6 +6513,7 @@
       "*_i.c",
       "*_p.c",
       "*_h.h",
+      "*_i.h",
       "*.ilk",
       "*.meta",
       "*.obj",
@@ -6753,10 +6686,6 @@
       "*.publishsettings",
       "orleans.codegen.cs",
       "",
-      "# Including strong name files can present a security risk",
-      "# (https://github.com/github/gitignore/pull/2483#issue-259490424)",
-      "#*.snk",
-      "",
       "# Since there are multiple workflows, uncomment next line to ignore bower_components",
       "# (https://github.com/github/gitignore/pull/1529#issuecomment-104372622)",
       "#bower_components/",
@@ -6810,10 +6739,6 @@
       "# Visual Studio 6 workspace and project file (working project files containing files to include in project)",
       "*.dsw",
       "*.dsp",
-      "",
-      "# Visual Studio 6 technical files",
-      "*.ncb",
-      "*.aps",
       "",
       "# Visual Studio LightSwitch build output",
       "**/*.HTMLClient/GeneratedArtifacts",
@@ -6908,30 +6833,18 @@
       "*.cab",
       "*.msi",
       "*.msix",
+      "*.msixbundle",
       "*.msm",
       "*.msp",
       "",
       "# Official VS Code C# Dev Kit Extension exclusion",
       "#*.lscache",
-      "",
-      "$0"
-    ]
-  },
-  "Use VVVV.gitignore": {
-    "prefix": "VVVV.gitignore",
-    "body": [
-      "",
-      "# .v4p backup files",
-      "*~.xml",
-      "",
-      "# Dynamic plugins .dll",
-      "bin/",
-      "",
       "$0"
     ]
   },
   "Use Waf.gitignore": {
     "prefix": "Waf.gitignore",
+    "description": "GitHub gitignore: Waf.gitignore",
     "body": [
       "# For projects that use the Waf build system: https://waf.io/",
       "# Dot-hidden on Unix-like systems",
@@ -6942,12 +6855,12 @@
       "waf3-*-*/",
       "# Lockfile",
       ".lock-waf_*_build",
-      "",
       "$0"
     ]
   },
   "Use WordPress.gitignore": {
     "prefix": "WordPress.gitignore",
+    "description": "GitHub gitignore: WordPress.gitignore",
     "body": [
       "# WordPress - ignore core, configuration, examples, uploads and logs.",
       "# https://github.com/github/gitignore/blob/main/WordPress.gitignore",
@@ -6997,12 +6910,12 @@
       "# Note: If you wish to whitelist themes,",
       "# uncomment the next line",
       "#/wp-content/themes",
-      "",
       "$0"
     ]
   },
   "Use Xojo.gitignore": {
     "prefix": "Xojo.gitignore",
+    "description": "GitHub gitignore: Xojo.gitignore",
     "body": [
       "# Xojo (formerly REALbasic and Real Studio)",
       "Builds - */",
@@ -7014,12 +6927,12 @@
       "*.rbuistate",
       "*.xojo_uistate",
       "*.obsolete*",
-      "",
       "$0"
     ]
   },
   "Use Yeoman.gitignore": {
     "prefix": "Yeoman.gitignore",
+    "description": "GitHub gitignore: Yeoman.gitignore",
     "body": [
       "node_modules/",
       "bower_components/",
@@ -7027,12 +6940,12 @@
       "",
       "build/",
       "dist/",
-      "",
       "$0"
     ]
   },
   "Use Yii.gitignore": {
     "prefix": "Yii.gitignore",
+    "description": "GitHub gitignore: Yii.gitignore",
     "body": [
       "assets/*",
       "!assets/.gitignore",
@@ -7040,12 +6953,12 @@
       "!protected/runtime/.gitignore",
       "protected/data/*.db",
       "themes/classic/views/",
-      "",
       "$0"
     ]
   },
   "Use ZendFramework.gitignore": {
     "prefix": "ZendFramework.gitignore",
+    "description": "GitHub gitignore: ZendFramework.gitignore",
     "body": [
       "# Composer files",
       "composer.phar",
@@ -7071,12 +6984,12 @@
       "# Legacy ZF1",
       "demos/",
       "extras/documentation",
-      "",
       "$0"
     ]
   },
   "Use Zephir.gitignore": {
     "prefix": "Zephir.gitignore",
+    "description": "GitHub gitignore: Zephir.gitignore",
     "body": [
       "# Cache files, generates by Zephir",
       ".temp/",
@@ -7104,17 +7017,1931 @@
       "ext/run-tests.php",
       "ext/.deps",
       "ext/libtool",
-      "",
       "$0"
     ]
   },
   "Use Zig.gitignore": {
     "prefix": "Zig.gitignore",
+    "description": "GitHub gitignore: Zig.gitignore",
     "body": [
       ".zig-cache/",
       "zig-out/",
+      "zig-pkg/",
       "*.o",
+      "$0"
+    ]
+  },
+  "Use bun.gitignore": {
+    "prefix": "bun.gitignore",
+    "description": "GitHub gitignore: bun.gitignore",
+    "body": [
+      "# Logs",
+      "logs",
+      "*.log",
+      "npm-debug.log*",
+      "yarn-debug.log*",
+      "yarn-error.log*",
+      "lerna-debug.log*",
       "",
+      "# database",
+      "*.sqlite",
+      "",
+      "# package-json",
+      "package-json.lock",
+      "",
+      "# bun deploy file",
+      "node_modules.bun",
+      "",
+      "# Diagnostic reports (https://nodejs.org/api/report.html)",
+      "report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json",
+      "",
+      "# Runtime data",
+      "pids",
+      "*.pid",
+      "*.seed",
+      "*.pid.lock",
+      "",
+      "# Directory for instrumented libs generated by jscoverage/JSCover",
+      "lib-cov",
+      "",
+      "# Coverage directory used by tools like istanbul",
+      "coverage",
+      "*.lcov",
+      "",
+      "# nyc test coverage",
+      ".nyc_output",
+      "",
+      "# Grunt intermediate storage (https://gruntjs.com/creating-plugins#storing-task-files)",
+      ".grunt",
+      "",
+      "# Bower dependency directory (https://bower.io/)",
+      "bower_components",
+      "",
+      "# node-waf configuration",
+      ".lock-wscript",
+      "",
+      "# Compiled binary addons (https://nodejs.org/api/addons.html)",
+      "build/Release",
+      "",
+      "# Dependency directories",
+      "node_modules/",
+      "jspm_packages/",
+      "",
+      "# TypeScript v1 declaration files",
+      "typings/",
+      "",
+      "# TypeScript cache",
+      "*.tsbuildinfo",
+      "",
+      "# Optional npm cache directory",
+      ".npm",
+      "",
+      "# Optional eslint cache",
+      ".eslintcache",
+      "",
+      "# Microbundle cache",
+      ".rpt2_cache/",
+      ".rts2_cache_cjs/",
+      ".rts2_cache_es/",
+      ".rts2_cache_umd/",
+      "",
+      "# Optional REPL history",
+      ".node_repl_history",
+      "",
+      "# Output of 'npm pack'",
+      "*.tgz",
+      "",
+      "# Yarn Integrity file",
+      ".yarn-integrity",
+      "",
+      "# dotenv environment variables file",
+      ".env",
+      ".env.test",
+      "",
+      "# parcel-bundler cache (https://parceljs.org/)",
+      ".cache",
+      "",
+      "# Next.js build output",
+      ".next",
+      "",
+      "# Nuxt.js build / generate output",
+      ".nuxt",
+      "dist",
+      "",
+      "# Gatsby files",
+      ".cache/",
+      "# Comment in the public line in if your project uses Gatsby and *not* Next.js",
+      "# https://nextjs.org/blog/next-9-1#public-directory-support",
+      "# public",
+      "",
+      "# vuepress build output",
+      ".vuepress/dist",
+      "",
+      "# Serverless directories",
+      ".serverless/",
+      "",
+      "# FuseBox cache",
+      ".fusebox/",
+      "",
+      "# DynamoDB Local files",
+      ".dynamodb/",
+      "",
+      "# TernJS port file",
+      ".tern-port",
+      "$0"
+    ]
+  },
+  "Use ecu.test.gitignore": {
+    "prefix": "ecu.test.gitignore",
+    "description": "GitHub gitignore: ecu.test.gitignore",
+    "body": [
+      "# gitignore template for ecu.test workspaces - by tracetronic https://tracetronic.com",
+      "# website: https://www.ecu-test.com",
+      "#   * all directories are related to the default directories, please adapt the .gitignore if you use customized directories",
+      "",
+      "# Dynamic workspace settings",
+      "#   * We don't recommend to ignore the .workspace directory, because of important",
+      "#     * project specific settings",
+      "#     * local user settings",
+      ".workspace/ETdrive.xml",
+      ".workspace/favorites.xml",
+      ".workspace/filters.xml",
+      ".workspace/generators.xml",
+      ".workspace/history.xml",
+      ".workspace/parallelExecution.xml",
+      ".workspace/signalviewer.xml",
+      ".workspace/signalViewerHistory.json",
+      ".workspace/signalviewer2layout.xml",
+      ".workspace/testeditor.xml",
+      ".workspace/tooladapter.xml",
+      ".workspace/view.xml",
+      "# optional, if your process depends on this file remove exclusion",
+      ".workspace/attributeLists.xml",
+      ".workspace/interactiveexecution.xml",
+      ".workspace/protocol.xml",
+      ".workspace/pythonlibrary.xml",
+      "# deprecated, support for older versions",
+      ".workspace/traceexplorer.xml",
+      "",
+      "# Custom file formats and test dependencies",
+      "#  * you can manage your artifacts also with test.guide (https://www.test-guide.info) and reference them via Playbooks",
+      "*.arxml",
+      "*.a2l",
+      "*.dbc",
+      "*.hex",
+      "*.s19",
+      "[tT]estdata",
+      "[tT]estdaten",
+      "",
+      "# Test results and test execution related content",
+      "#   * Git is not intended to store and provide test results for all iterations",
+      "#   * We recommend to use test.guide (https://www.test-guide.info) for the test report management",
+      "TestReports",
+      "",
+      "# Report generators and templates",
+      "#   * if you want to provide (f.e.) your own report generators exclude the directory here and ignore only the unnecessary subdirectories",
+      "Templates",
+      "",
+      "# optional, default for external Python libraries",
+      "PyLibs",
+      "",
+      "# Exclude large binary artifacts",
+      "#  * you can manage your artifacts also with test.guide (https://www.test-guide.info) and reference them via Playbooks",
+      "Offline-FIUs",
+      "Offline-Models",
+      "Offline-SGBDs",
+      "*.exe",
+      "*.msi",
+      "*.zip",
+      "*.7z",
+      "",
+      "# Exclude default and custom temporary directories",
+      "Backup_*",
+      "",
+      "# Python bytecode and cache files",
+      "__pycache__/",
+      "*.py[cod]",
+      "$0"
+    ]
+  },
+  "Use AL.gitignore": {
+    "prefix": "AL.gitignore",
+    "description": "GitHub gitignore: Global/AL.gitignore",
+    "body": [
+      ".vscode/*",
+      "!.vscode/settings.json",
+      "!.vscode/tasks.json",
+      "!.vscode/launch.json",
+      "!.vscode/extensions.json",
+      "*.code-workspace",
+      "",
+      "# Local History for Visual Studio Code",
+      ".history/",
+      "*.app",
+      ".snapshots/*",
+      "$0"
+    ]
+  },
+  "Use Agents.gitignore": {
+    "prefix": "Agents.gitignore",
+    "description": "GitHub gitignore: Global/Agents.gitignore",
+    "body": [
+      "# AI agents and assistants",
+      "#",
+      "# Some common agent instruction and project configuration files are listed",
+      "# below as commented-out examples. They are often intentionally committed and",
+      "# shared with a team, so only uncomment them if they are local-only in your",
+      "# project.",
+      "",
+      "# PLAN.md",
+      "# WARP.md",
+      "# CRUSH.md",
+      "# QWEN.md",
+      "",
+      "# OpenAI Codex",
+      "# AGENTS.md",
+      "# .codex/",
+      "",
+      "# Aider",
+      ".aider.input.history",
+      ".aider.chat.history.md",
+      ".aider.llm.history",
+      ".aider.tags.cache.v*",
+      "# .aiderignore",
+      "",
+      "# Claude Code",
+      ".claude/*.local.json",
+      ".claude/**/*.log",
+      ".claude/worktrees/",
+      "CLAUDE.local.md",
+      "# .claude/",
+      "",
+      "# Gemini CLI",
+      "# GEMINI.md",
+      "gemini-debug.log",
+      ".gemini-clipboard/",
+      "# .gemini/",
+      "",
+      "# Mistral Vibe",
+      "# .vibe/",
+      "# .vibe/config.toml",
+      "# .vibe/hooks.toml",
+      "",
+      "# Cursor AI",
+      "# .cursorrules",
+      "# .cursor/",
+      "# .cursor.json",
+      "# .cursor-settings.yaml",
+      "",
+      "# Continue",
+      "# .continue/",
+      "# .continuerc.json",
+      "",
+      "# Cline",
+      "# .cline/",
+      "# .clinerules",
+      "# cline.json",
+      "",
+      "# Other agent/editor project config",
+      "# .warp/",
+      "# .crush/",
+      "# .codeium/",
+      "# .deepseek/",
+      "# .amazon-codewhisperer/",
+      "# .tabnineignore",
+      "# .tabnine/",
+      "",
+      "# Agent tool output written into the project",
+      ".playwright-mcp/",
+      ".remember/",
+      ".superpowers/",
+      "",
+      "# GitHub Copilot",
+      "# .github/copilot-instructions.md",
+      "",
+      "# Windsurf Editor",
+      "# .windsurfrules",
+      "# .windsurf/",
+      "",
+      "# Replit AI Development",
+      "# .replit",
+      "# replit.nix",
+      "$0"
+    ]
+  },
+  "Use Anjuta.gitignore": {
+    "prefix": "Anjuta.gitignore",
+    "description": "GitHub gitignore: Global/Anjuta.gitignore",
+    "body": [
+      "# Local configuration folder and symbol database",
+      "/.anjuta/",
+      "/.anjuta_sym_db.db",
+      "$0"
+    ]
+  },
+  "Use Ansible.gitignore": {
+    "prefix": "Ansible.gitignore",
+    "description": "GitHub gitignore: Global/Ansible.gitignore",
+    "body": [
+      "# The default root path for Ansible config files on the controller",
+      ".ansible/",
+      "",
+      "# Retry files generated for failed Ansible playbook runs",
+      "*.retry",
+      "$0"
+    ]
+  },
+  "Use Archives.gitignore": {
+    "prefix": "Archives.gitignore",
+    "description": "GitHub gitignore: Global/Archives.gitignore",
+    "body": [
+      "# It's better to unpack these files and commit the raw source because",
+      "# git has its own built in compression methods.",
+      "*.7z",
+      "*.jar",
+      "*.rar",
+      "*.zip",
+      "*.gz",
+      "*.gzip",
+      "*.tgz",
+      "*.bzip",
+      "*.bzip2",
+      "*.bz2",
+      "*.xz",
+      "*.lzma",
+      "*.cab",
+      "*.xar",
+      "*.zst",
+      "*.tzst",
+      "",
+      "# Packing-only formats",
+      "*.iso",
+      "*.tar",
+      "",
+      "# Package management formats",
+      "*.dmg",
+      "*.xpi",
+      "*.gem",
+      "*.egg",
+      "*.deb",
+      "*.rpm",
+      "*.msi",
+      "*.msm",
+      "*.msp",
+      "*.txz",
+      "$0"
+    ]
+  },
+  "Use Backup.gitignore": {
+    "prefix": "Backup.gitignore",
+    "description": "GitHub gitignore: Global/Backup.gitignore",
+    "body": [
+      "# Generic backup files",
+      "*.bak",
+      "*.back",
+      "*.backup",
+      "",
+      "# Norton Ghost backup files",
+      "*.gho",
+      "",
+      "# Generic original files",
+      "*.ori",
+      "*.orig",
+      "*.original",
+      "",
+      "# Generic temporary files",
+      "*.tmp",
+      "*.temp",
+      "*.temporary",
+      "$0"
+    ]
+  },
+  "Use Bazaar.gitignore": {
+    "prefix": "Bazaar.gitignore",
+    "description": "GitHub gitignore: Global/Bazaar.gitignore",
+    "body": [
+      ".bzr/",
+      ".bzrignore",
+      "$0"
+    ]
+  },
+  "Use BricxCC.gitignore": {
+    "prefix": "BricxCC.gitignore",
+    "description": "GitHub gitignore: Global/BricxCC.gitignore",
+    "body": [
+      "# Bricx Command Center IDE",
+      "# http://bricxcc.sourceforge.net",
+      "*.bak",
+      "*.sym",
+      "$0"
+    ]
+  },
+  "Use CVS.gitignore": {
+    "prefix": "CVS.gitignore",
+    "description": "GitHub gitignore: Global/CVS.gitignore",
+    "body": [
+      "/CVS/*",
+      "**/CVS/*",
+      ".cvsignore",
+      "*/.cvsignore",
+      "$0"
+    ]
+  },
+  "Use Calabash.gitignore": {
+    "prefix": "Calabash.gitignore",
+    "description": "GitHub gitignore: Global/Calabash.gitignore",
+    "body": [
+      "# Calabash / Cucumber",
+      "rerun/",
+      "reports/",
+      "screenshots/",
+      "screenshot*.png",
+      "test-servers/",
+      "",
+      "# bundler",
+      ".bundle",
+      "vendor",
+      "$0"
+    ]
+  },
+  "Use Cloud9.gitignore": {
+    "prefix": "Cloud9.gitignore",
+    "description": "GitHub gitignore: Global/Cloud9.gitignore",
+    "body": [
+      "# Cloud9 IDE - http://c9.io",
+      ".c9revisions",
+      ".c9",
+      "$0"
+    ]
+  },
+  "Use CodeKit.gitignore": {
+    "prefix": "CodeKit.gitignore",
+    "description": "GitHub gitignore: Global/CodeKit.gitignore",
+    "body": [
+      "# General CodeKit files to ignore",
+      "config.codekit",
+      "config.codekit3",
+      "/min",
+      "$0"
+    ]
+  },
+  "Use Cursor.gitignore": {
+    "prefix": "Cursor.gitignore",
+    "description": "GitHub gitignore: Global/Cursor.gitignore",
+    "body": [
+      ".cursorignore",
+      ".cursorindexingignore",
+      "$0"
+    ]
+  },
+  "Use DartEditor.gitignore": {
+    "prefix": "DartEditor.gitignore",
+    "description": "GitHub gitignore: Global/DartEditor.gitignore",
+    "body": [
+      ".project",
+      ".buildlog",
+      "$0"
+    ]
+  },
+  "Use Diff.gitignore": {
+    "prefix": "Diff.gitignore",
+    "description": "GitHub gitignore: Global/Diff.gitignore",
+    "body": [
+      "*.patch",
+      "*.diff",
+      "$0"
+    ]
+  },
+  "Use Dreamweaver.gitignore": {
+    "prefix": "Dreamweaver.gitignore",
+    "description": "GitHub gitignore: Global/Dreamweaver.gitignore",
+    "body": [
+      "# DW Dreamweaver added files",
+      "_notes",
+      "_compareTemp",
+      "configs/",
+      "dwsync.xml",
+      "dw_php_codehinting.config",
+      "*.mno",
+      "$0"
+    ]
+  },
+  "Use Dropbox.gitignore": {
+    "prefix": "Dropbox.gitignore",
+    "description": "GitHub gitignore: Global/Dropbox.gitignore",
+    "body": [
+      "# Dropbox settings and caches",
+      ".dropbox",
+      ".dropbox.attr",
+      ".dropbox.cache",
+      "$0"
+    ]
+  },
+  "Use Eclipse.gitignore": {
+    "prefix": "Eclipse.gitignore",
+    "description": "GitHub gitignore: Global/Eclipse.gitignore",
+    "body": [
+      ".metadata",
+      "bin/",
+      "tmp/",
+      "*.tmp",
+      "*.bak",
+      "*.swp",
+      "*~.nib",
+      "local.properties",
+      ".settings/",
+      ".loadpath",
+      ".recommenders",
+      "",
+      "# External tool builders",
+      ".externalToolBuilders/",
+      "",
+      "# Locally stored \"Eclipse launch configurations\"",
+      "*.launch",
+      "",
+      "# PyDev specific (Python IDE for Eclipse)",
+      "*.pydevproject",
+      "",
+      "# CDT-specific (C/C++ Development Tooling)",
+      ".cproject",
+      "",
+      "# CDT- autotools",
+      ".autotools",
+      "",
+      "# Java annotation processor (APT)",
+      ".factorypath",
+      "",
+      "# PDT-specific (PHP Development Tools)",
+      ".buildpath",
+      "",
+      "# sbteclipse plugin",
+      ".target",
+      "",
+      "# Tern plugin",
+      ".tern-project",
+      "",
+      "# TeXlipse plugin",
+      ".texlipse",
+      "",
+      "# STS (Spring Tool Suite)",
+      ".springBeans",
+      "",
+      "# Code Recommenders",
+      ".recommenders/",
+      "",
+      "# Annotation Processing",
+      ".apt_generated/",
+      ".apt_generated_tests/",
+      "",
+      "# Scala IDE specific (Scala & Java development for Eclipse)",
+      ".cache-main",
+      ".scala_dependencies",
+      ".worksheet",
+      "",
+      "# Uncomment this line if you wish to ignore the project description file.",
+      "# Typically, this file would be tracked if it contains build/dependency configurations:",
+      "#.project",
+      "$0"
+    ]
+  },
+  "Use EiffelStudio.gitignore": {
+    "prefix": "EiffelStudio.gitignore",
+    "description": "GitHub gitignore: Global/EiffelStudio.gitignore",
+    "body": [
+      "# The compilation directory",
+      "EIFGENs",
+      "$0"
+    ]
+  },
+  "Use Emacs.gitignore": {
+    "prefix": "Emacs.gitignore",
+    "description": "GitHub gitignore: Global/Emacs.gitignore",
+    "body": [
+      "# -*- mode: gitignore; -*-",
+      "*~",
+      "\\\\#*\\\\#",
+      "/.emacs.desktop",
+      "/.emacs.desktop.lock",
+      "*.elc",
+      "auto-save-list",
+      "tramp",
+      ".\\\\#*",
+      "",
+      "# Org-mode",
+      ".org-id-locations",
+      "*_archive",
+      "",
+      "# flymake-mode",
+      "*_flymake.*",
+      "",
+      "# eshell files",
+      "/eshell/history",
+      "/eshell/lastdir",
+      "",
+      "# elpa packages",
+      "/elpa/",
+      "",
+      "# reftex files",
+      "*.rel",
+      "",
+      "# AUCTeX auto folder",
+      "/auto/",
+      "",
+      "# cask packages",
+      ".cask/",
+      "dist/",
+      "",
+      "# Flycheck",
+      "flycheck_*.el",
+      "",
+      "# server auth directory",
+      "/server/",
+      "",
+      "# projectiles files",
+      ".projectile",
+      "",
+      "# directory configuration",
+      ".dir-locals.el",
+      "",
+      "# network security",
+      "/network-security.data",
+      "",
+      "# undo-tree",
+      "*.~undo-tree~",
+      "$0"
+    ]
+  },
+  "Use Ensime.gitignore": {
+    "prefix": "Ensime.gitignore",
+    "description": "GitHub gitignore: Global/Ensime.gitignore",
+    "body": [
+      "# Ensime specific",
+      ".ensime",
+      ".ensime_cache/",
+      ".ensime_lucene/",
+      "$0"
+    ]
+  },
+  "Use Espresso.gitignore": {
+    "prefix": "Espresso.gitignore",
+    "description": "GitHub gitignore: Global/Espresso.gitignore",
+    "body": [
+      "*.esproj",
+      "$0"
+    ]
+  },
+  "Use FlexBuilder.gitignore": {
+    "prefix": "FlexBuilder.gitignore",
+    "description": "GitHub gitignore: Global/FlexBuilder.gitignore",
+    "body": [
+      "bin/",
+      "bin-debug/",
+      "bin-release/",
+      "$0"
+    ]
+  },
+  "Use GPG.gitignore": {
+    "prefix": "GPG.gitignore",
+    "description": "GitHub gitignore: Global/GPG.gitignore",
+    "body": [
+      "secring.*",
+      "$0"
+    ]
+  },
+  "Use Images.gitignore": {
+    "prefix": "Images.gitignore",
+    "description": "GitHub gitignore: Global/Images.gitignore",
+    "body": [
+      "# JPEG",
+      "*.jpg",
+      "*.jpeg",
+      "*.jpe",
+      "*.jif",
+      "*.jfif",
+      "*.jfi",
+      "",
+      "# JPEG 2000",
+      "*.jp2",
+      "*.j2k",
+      "*.jpf",
+      "*.jpx",
+      "*.jpm",
+      "*.mj2",
+      "",
+      "# JPEG XR",
+      "*.jxr",
+      "*.hdp",
+      "*.wdp",
+      "",
+      "# Graphics Interchange Format",
+      "*.gif",
+      "",
+      "# RAW",
+      "*.raw",
+      "",
+      "# Web P",
+      "*.webp",
+      "",
+      "# Portable Network Graphics",
+      "*.png",
+      "",
+      "# Animated Portable Network Graphics",
+      "*.apng",
+      "",
+      "# Multiple-image Network Graphics",
+      "*.mng",
+      "",
+      "# Tagged Image File Format",
+      "*.tiff",
+      "*.tif",
+      "",
+      "# Scalable Vector Graphics",
+      "*.svg",
+      "*.svgz",
+      "",
+      "# Portable Document Format",
+      "*.pdf",
+      "",
+      "# X BitMap",
+      "*.xbm",
+      "",
+      "# BMP",
+      "*.bmp",
+      "*.dib",
+      "",
+      "# ICO",
+      "*.ico",
+      "",
+      "# 3D Images",
+      "*.3dm",
+      "*.max",
+      "$0"
+    ]
+  },
+  "Use JDeveloper.gitignore": {
+    "prefix": "JDeveloper.gitignore",
+    "description": "GitHub gitignore: Global/JDeveloper.gitignore",
+    "body": [
+      "# default application storage directory used by the IDE Performance Cache feature",
+      ".data/",
+      "",
+      "# used for ADF styles caching",
+      "temp/",
+      "",
+      "# default output directories",
+      "classes/",
+      "deploy/",
+      "javadoc/",
+      "",
+      "# lock file, a part of Oracle Credential Store Framework",
+      "cwallet.sso.lck",
+      "$0"
+    ]
+  },
+  "Use JEnv.gitignore": {
+    "prefix": "JEnv.gitignore",
+    "description": "GitHub gitignore: Global/JEnv.gitignore",
+    "body": [
+      "# JEnv local Java version configuration file",
+      ".java-version",
+      "",
+      "# Used by previous versions of JEnv",
+      ".jenv-version",
+      "$0"
+    ]
+  },
+  "Use JetBrains.gitignore": {
+    "prefix": "JetBrains.gitignore",
+    "description": "GitHub gitignore: Global/JetBrains.gitignore",
+    "body": [
+      "# Covers JetBrains IDEs: IntelliJ, GoLand, RubyMine, PhpStorm, AppCode, PyCharm, CLion, Android Studio, WebStorm and Rider",
+      "# Reference: https://intellij-support.jetbrains.com/hc/en-us/articles/206544839",
+      "",
+      "# User-specific stuff",
+      ".idea/**/workspace.xml",
+      ".idea/**/tasks.xml",
+      ".idea/**/usage.statistics.xml",
+      ".idea/**/dictionaries",
+      ".idea/**/shelf",
+      "",
+      "# AWS User-specific",
+      ".idea/**/aws.xml",
+      "",
+      "# Generated files",
+      ".idea/**/contentModel.xml",
+      "",
+      "# Sensitive or high-churn files",
+      ".idea/**/dataSources/",
+      ".idea/**/dataSources.ids",
+      ".idea/**/dataSources.local.xml",
+      ".idea/**/sqlDataSources.xml",
+      ".idea/**/dynamic.xml",
+      ".idea/**/uiDesigner.xml",
+      ".idea/**/dbnavigator.xml",
+      "",
+      "# Gradle",
+      ".idea/**/gradle.xml",
+      ".idea/**/libraries",
+      "",
+      "# Gradle and Maven with auto-import",
+      "# When using Gradle or Maven with auto-import, you should exclude module files,",
+      "# since they will be recreated, and may cause churn.  Uncomment if using",
+      "# auto-import.",
+      "# .idea/artifacts",
+      "# .idea/compiler.xml",
+      "# .idea/jarRepositories.xml",
+      "# .idea/modules.xml",
+      "# .idea/*.iml",
+      "# .idea/modules",
+      "# *.iml",
+      "# *.ipr",
+      "",
+      "# CMake",
+      "cmake-build-*/",
+      "",
+      "# Mongo Explorer plugin",
+      ".idea/**/mongoSettings.xml",
+      "",
+      "# File-based project format",
+      "*.iws",
+      "",
+      "# IntelliJ",
+      "out/",
+      "",
+      "# mpeltonen/sbt-idea plugin",
+      ".idea_modules/",
+      "",
+      "# JIRA plugin",
+      "atlassian-ide-plugin.xml",
+      "",
+      "# Cursive Clojure plugin",
+      ".idea/replstate.xml",
+      "",
+      "# SonarLint plugin",
+      ".idea/sonarlint/",
+      "# see https://community.sonarsource.com/t/is-the-file-idea-idea-idea-sonarlint-xml-intended-to-be-under-source-control/121119",
+      ".idea/sonarlint.xml",
+      "",
+      "# Crashlytics plugin (for Android Studio and IntelliJ)",
+      "com_crashlytics_export_strings.xml",
+      "crashlytics.properties",
+      "crashlytics-build.properties",
+      "fabric.properties",
+      "",
+      "# Editor-based HTTP Client",
+      ".idea/httpRequests",
+      "http-client.private.env.json",
+      "",
+      "# Android studio 3.1+ serialized cache file",
+      ".idea/caches/build_file_checksums.ser",
+      "",
+      "# Apifox Helper cache",
+      ".idea/.cache/.Apifox_Helper",
+      ".idea/ApifoxUploaderProjectSetting.xml",
+      "",
+      "# Github Copilot persisted session migrations, see: https://github.com/microsoft/copilot-intellij-feedback/issues/712#issuecomment-3322062215",
+      ".idea/**/copilot.data.migration.*.xml",
+      "",
+      "# Kubernetes Plugin",
+      ".idea/kubernetes/configs/kubeconfig_*",
+      "$0"
+    ]
+  },
+  "Use KDevelop4.gitignore": {
+    "prefix": "KDevelop4.gitignore",
+    "description": "GitHub gitignore: Global/KDevelop4.gitignore",
+    "body": [
+      "*.kdev4",
+      ".kdev4/",
+      "$0"
+    ]
+  },
+  "Use Kate.gitignore": {
+    "prefix": "Kate.gitignore",
+    "description": "GitHub gitignore: Global/Kate.gitignore",
+    "body": [
+      "# Swap Files #",
+      ".*.kate-swp",
+      ".swp.*",
+      "",
+      "# Local project settings",
+      ".kateproject.local",
+      "$0"
+    ]
+  },
+  "Use Lazarus.gitignore": {
+    "prefix": "Lazarus.gitignore",
+    "description": "GitHub gitignore: Global/Lazarus.gitignore",
+    "body": [
+      "# Lazarus compiler-generated binaries (safe to delete)",
+      "*.exe",
+      "*.dll",
+      "*.so",
+      "*.dylib",
+      "*.lrs",
+      "*.res",
+      "*.compiled",
+      "*.dbg",
+      "*.ppu",
+      "*.o",
+      "*.or",
+      "*.a",
+      "",
+      "# Lazarus autogenerated files (duplicated info)",
+      "*.rst",
+      "*.rsj",
+      "*.lrt",
+      "",
+      "# Lazarus local files (user-specific info)",
+      "*.lps",
+      "",
+      "# Lazarus backups and unit output folders.",
+      "# These can be changed by user in Lazarus/project options.",
+      "backup/",
+      "*.bak",
+      "lib/",
+      "",
+      "# Application bundle for Mac OS",
+      "*.app/",
+      "$0"
+    ]
+  },
+  "Use Lefthook.gitignore": {
+    "prefix": "Lefthook.gitignore",
+    "description": "GitHub gitignore: Global/Lefthook.gitignore",
+    "body": [
+      "# https://lefthook.dev/configuration/#config-file-name",
+      "/.lefthook-local.json",
+      "/.lefthook-local.toml",
+      "/.lefthook-local.yaml",
+      "/.lefthook-local.yml",
+      "/lefthook-local.json",
+      "/lefthook-local.toml",
+      "/lefthook-local.yaml",
+      "/lefthook-local.yml",
+      "/.config/lefthook-local.json",
+      "/.config/lefthook-local.toml",
+      "/.config/lefthook-local.yaml",
+      "/.config/lefthook-local.yml",
+      "",
+      "# https://lefthook.dev/configuration/source_dir_local.html",
+      "/.lefthook-local/",
+      "$0"
+    ]
+  },
+  "Use LibreOffice.gitignore": {
+    "prefix": "LibreOffice.gitignore",
+    "description": "GitHub gitignore: Global/LibreOffice.gitignore",
+    "body": [
+      "# LibreOffice locks",
+      ".~lock.*#",
+      "$0"
+    ]
+  },
+  "Use Linux.gitignore": {
+    "prefix": "Linux.gitignore",
+    "description": "GitHub gitignore: Global/Linux.gitignore",
+    "body": [
+      "*~",
+      "",
+      "# temporary files which can be created if a process still has a handle open of a deleted file",
+      ".fuse_hidden*",
+      "",
+      "# Metadata left by Dolphin file manager, which comes with KDE Plasma",
+      ".directory",
+      "",
+      "# Linux trash folder which might appear on any partition or disk",
+      ".Trash/",
+      ".Trash-*",
+      "",
+      "# .nfs files are created when an open file is removed but is still being accessed",
+      ".nfs*",
+      "",
+      "# Log files created by default by the nohup command",
+      "nohup.out",
+      "$0"
+    ]
+  },
+  "Use LyX.gitignore": {
+    "prefix": "LyX.gitignore",
+    "description": "GitHub gitignore: Global/LyX.gitignore",
+    "body": [
+      "# Ignore LyX backup and autosave files",
+      "# http://www.lyx.org/",
+      "*.lyx~",
+      "*.lyx#",
+      "$0"
+    ]
+  },
+  "Use MATLAB.gitignore": {
+    "prefix": "MATLAB.gitignore",
+    "description": "GitHub gitignore: Global/MATLAB.gitignore",
+    "body": [
+      "# Autosave files",
+      "*.asv",
+      "*.m~",
+      "*.autosave",
+      "*.slx.r*",
+      "*.mdl.r*",
+      "*.bak",
+      "",
+      "# Derived content-obscured files",
+      "*.p",
+      "",
+      "# Compiled MEX files",
+      "*.mex*",
+      "",
+      "# Packaged app and toolbox files",
+      "*.mlappinstall",
+      "*.mltbx",
+      "",
+      "# Deployable archives",
+      "*.ctf",
+      "",
+      "# Generated helpsearch folders",
+      "helpsearch*/",
+      "",
+      "# Code generation folders",
+      "slprj/",
+      "sccprj/",
+      "codegen/",
+      "",
+      "# Cache files",
+      "*.slxc",
+      "",
+      "# Cloud based storage dotfile",
+      ".MATLABDriveTag",
+      "$0"
+    ]
+  },
+  "Use Mercurial.gitignore": {
+    "prefix": "Mercurial.gitignore",
+    "description": "GitHub gitignore: Global/Mercurial.gitignore",
+    "body": [
+      ".hg/",
+      ".hgignore",
+      ".hgsigs",
+      ".hgsub",
+      ".hgsubstate",
+      ".hgtags",
+      "$0"
+    ]
+  },
+  "Use Metals.gitignore": {
+    "prefix": "Metals.gitignore",
+    "description": "GitHub gitignore: Global/Metals.gitignore",
+    "body": [
+      "# Metals (Scala Language Server)",
+      "# Reference: https://scalameta.org/metals/docs/editors/vscode#files-and-directories-to-include-in-your-gitignore",
+      ".metals/",
+      ".bloop/",
+      ".ammonite/",
+      "metals.sbt",
+      "$0"
+    ]
+  },
+  "Use MicrosoftOffice.gitignore": {
+    "prefix": "MicrosoftOffice.gitignore",
+    "description": "GitHub gitignore: Global/MicrosoftOffice.gitignore",
+    "body": [
+      "*.tmp",
+      "",
+      "# Word temporary",
+      "~\\$*.doc*",
+      "~\\$*.dot*",
+      "",
+      "# Word Auto Backup File",
+      "Backup of *.doc*",
+      "",
+      "# Excel temporary",
+      "~\\$*.xls*",
+      "",
+      "# Excel Backup File",
+      "*.xlk",
+      "",
+      "# PowerPoint temporary",
+      "~\\$*.ppt*",
+      "",
+      "# Visio autosave temporary files",
+      "*.~vsd*",
+      "$0"
+    ]
+  },
+  "Use Momentics.gitignore": {
+    "prefix": "Momentics.gitignore",
+    "description": "GitHub gitignore: Global/Momentics.gitignore",
+    "body": [
+      "# Built files",
+      "x86/",
+      "arm/",
+      "arm-p/",
+      "translations/*.qm",
+      "",
+      "# IDE settings",
+      ".settings/",
+      "$0"
+    ]
+  },
+  "Use MonoDevelop.gitignore": {
+    "prefix": "MonoDevelop.gitignore",
+    "description": "GitHub gitignore: Global/MonoDevelop.gitignore",
+    "body": [
+      "#User Specific",
+      "*.userprefs",
+      "*.usertasks",
+      "",
+      "#Mono Project Files",
+      "*.pidb",
+      "*.resources",
+      "test-results/",
+      "$0"
+    ]
+  },
+  "Use NetBeans.gitignore": {
+    "prefix": "NetBeans.gitignore",
+    "description": "GitHub gitignore: Global/NetBeans.gitignore",
+    "body": [
+      "**/nbproject/private/",
+      "**/nbproject/Makefile-*.mk",
+      "**/nbproject/Package-*.bash",
+      "build/",
+      "nbbuild/",
+      "dist/",
+      "nbdist/",
+      ".nb-gradle/",
+      "$0"
+    ]
+  },
+  "Use Ninja.gitignore": {
+    "prefix": "Ninja.gitignore",
+    "description": "GitHub gitignore: Global/Ninja.gitignore",
+    "body": [
+      ".ninja_deps",
+      ".ninja_log",
+      "$0"
+    ]
+  },
+  "Use NotepadPP.gitignore": {
+    "prefix": "NotepadPP.gitignore",
+    "description": "GitHub gitignore: Global/NotepadPP.gitignore",
+    "body": [
+      "# Notepad++ backups #",
+      "*.bak",
+      "$0"
+    ]
+  },
+  "Use Octave.gitignore": {
+    "prefix": "Octave.gitignore",
+    "description": "GitHub gitignore: Global/Octave.gitignore",
+    "body": [
+      "# Autosave files",
+      "*.asv",
+      "*.m~",
+      "*.autosave",
+      "*.slx.r*",
+      "*.mdl.r*",
+      "*.bak",
+      "",
+      "# Derived content-obscured files",
+      "*.p",
+      "",
+      "# Compiled MEX files",
+      "*.mex*",
+      "",
+      "# Packaged app and toolbox files",
+      "*.mlappinstall",
+      "*.mltbx",
+      "",
+      "# Deployable archives",
+      "*.ctf",
+      "",
+      "# Generated helpsearch folders",
+      "helpsearch*/",
+      "",
+      "# Code generation folders",
+      "slprj/",
+      "sccprj/",
+      "codegen/",
+      "",
+      "# Cache files",
+      "*.slxc",
+      "",
+      "# Cloud based storage dotfile",
+      ".MATLABDriveTag",
+      "$0"
+    ]
+  },
+  "Use OhMyOpenAgent.gitignore": {
+    "prefix": "OhMyOpenAgent.gitignore",
+    "description": "GitHub gitignore: Global/OhMyOpenAgent.gitignore",
+    "body": [
+      ".sisyphus/*",
+      "!.sisyphus/rules/",
+      "$0"
+    ]
+  },
+  "Use Otto.gitignore": {
+    "prefix": "Otto.gitignore",
+    "description": "GitHub gitignore: Global/Otto.gitignore",
+    "body": [
+      ".otto/",
+      "$0"
+    ]
+  },
+  "Use PSoCCreator.gitignore": {
+    "prefix": "PSoCCreator.gitignore",
+    "description": "GitHub gitignore: Global/PSoCCreator.gitignore",
+    "body": [
+      "# Project Settings",
+      "*.cywrk.*",
+      "*.cyprj.*",
+      "",
+      "# Generated Assets and Resources",
+      "Debug/",
+      "Release/",
+      "Export/",
+      "*/codegentemp",
+      "*/Generated_Source",
+      "*_datasheet.pdf",
+      "*_timing.html",
+      "*.cycdx",
+      "*.cyfit",
+      "*.rpt",
+      "*.svd",
+      "*.log",
+      "*.zip",
+      "$0"
+    ]
+  },
+  "Use Patch.gitignore": {
+    "prefix": "Patch.gitignore",
+    "description": "GitHub gitignore: Global/Patch.gitignore",
+    "body": [
+      "*.orig",
+      "*.rej",
+      "$0"
+    ]
+  },
+  "Use PlatformIO.gitignore": {
+    "prefix": "PlatformIO.gitignore",
+    "description": "GitHub gitignore: Global/PlatformIO.gitignore",
+    "body": [
+      ".pio",
+      ".pioenvs",
+      ".piolibdeps",
+      ".vscode/.browse.c_cpp.db*",
+      ".vscode/c_cpp_properties.json",
+      ".vscode/launch.json",
+      "$0"
+    ]
+  },
+  "Use PuTTY.gitignore": {
+    "prefix": "PuTTY.gitignore",
+    "description": "GitHub gitignore: Global/PuTTY.gitignore",
+    "body": [
+      "# Private key",
+      "*.ppk",
+      "$0"
+    ]
+  },
+  "Use Redcar.gitignore": {
+    "prefix": "Redcar.gitignore",
+    "description": "GitHub gitignore: Global/Redcar.gitignore",
+    "body": [
+      ".redcar",
+      "$0"
+    ]
+  },
+  "Use Redis.gitignore": {
+    "prefix": "Redis.gitignore",
+    "description": "GitHub gitignore: Global/Redis.gitignore",
+    "body": [
+      "# Ignore redis binary dump (dump.rdb) files",
+      "",
+      "*.rdb",
+      "$0"
+    ]
+  },
+  "Use SBT.gitignore": {
+    "prefix": "SBT.gitignore",
+    "description": "GitHub gitignore: Global/SBT.gitignore",
+    "body": [
+      "# Simple Build Tool",
+      "# http://www.scala-sbt.org/release/docs/Getting-Started/Directories.html#configuring-version-control",
+      "",
+      "dist/*",
+      "target/",
+      "lib_managed/",
+      "src_managed/",
+      "project/boot/",
+      "project/plugins/project/",
+      ".history",
+      ".cache",
+      ".lib/",
+      ".bsp/",
+      "$0"
+    ]
+  },
+  "Use STM32CubeIDE.gitignore": {
+    "prefix": "STM32CubeIDE.gitignore",
+    "description": "GitHub gitignore: Global/STM32CubeIDE.gitignore",
+    "body": [
+      "# STM32CubeIDE specific files",
+      "",
+      "# Project-specific settings. Ignore it if developers have different preferences.",
+      "# However, if you want all team members to use the same code formatting and settings,",
+      "# consider including the .settings folder in the repository.",
+      "",
+      "# /.settings/",
+      "",
+      "# Ignore Eclipse-based IDE launch configurations.",
+      "# Uncomment if you want each developer to have their own unique debug configurations.",
+      "#*.launch",
+      "",
+      "# Ignore any JLink-related files (debug configurations).",
+      "# Uncomment if you want each developer to have their own unique debug configurations.",
+      "#*.jlink",
+      "",
+      "# Ignore log files generated by the IDE.",
+      "# These are not necessary for version control.",
+      "*.log",
+      "",
+      "# Build files",
+      "",
+      "# Ignore build output directories.",
+      "# These are not needed in the repository as they are generated during the build process.",
+      "Debug/",
+      "Release/",
+      "",
+      "# Ignore common binary and object files generated during compilation.",
+      "# They should not be included in the repository as they are build artifacts.",
+      "*.elf",
+      "*.map",
+      "*.bin",
+      "*.hex",
+      "*.srec",
+      "*.lst",
+      "*.o",
+      "*.d",
+      "*.a",
+      "*.su",
+      "*.crl",
+      "",
+      "#TouchGFX files (in case your project has touchGFX)",
+      "TouchGFX/generated",
+      "TouchGFX/build",
+      "TouchGFX/simulator/msvs/.vs",
+      "",
+      "# Backup files",
+      "",
+      "# Ignore temporary and backup files generated by the operating system and editor.",
+      "# These are not needed in the repository.",
+      "*.bak",
+      "$0"
+    ]
+  },
+  "Use SVN.gitignore": {
+    "prefix": "SVN.gitignore",
+    "description": "GitHub gitignore: Global/SVN.gitignore",
+    "body": [
+      ".svn/",
+      "$0"
+    ]
+  },
+  "Use SlickEdit.gitignore": {
+    "prefix": "SlickEdit.gitignore",
+    "description": "GitHub gitignore: Global/SlickEdit.gitignore",
+    "body": [
+      "# SlickEdit workspace and project files are ignored by default because",
+      "# typically they are considered to be developer-specific and not part of a",
+      "# project.",
+      "*.vpw",
+      "*.vpj",
+      "",
+      "# SlickEdit workspace history and tag files always contain user-specific",
+      "# data so they should not be stored in a repository.",
+      "*.vpwhistu",
+      "*.vpwhist",
+      "*.vtg",
+      "$0"
+    ]
+  },
+  "Use Stata.gitignore": {
+    "prefix": "Stata.gitignore",
+    "description": "GitHub gitignore: Global/Stata.gitignore",
+    "body": [
+      "# .gitignore file for git projects containing Stata files",
+      "# Commercial statistical software: http://www.stata.com",
+      "",
+      "# Stata dataset and output files",
+      "*.dta",
+      "*.gph",
+      "*.log",
+      "*.smcl",
+      "*.stpr",
+      "*.stsem",
+      "~*.stswp",
+      "",
+      "# Graphic export files from Stata",
+      "# Stata command graph export: http://www.stata.com/manuals14/g-2graphexport.pdf",
+      "#",
+      "# You may add graphic export files to your .gitignore. However you should be",
+      "# aware that this will exclude all image files from this main directory",
+      "# and subdirectories.",
+      "# *.ps",
+      "# *.eps",
+      "# *.wmf",
+      "# *.emf",
+      "# *.pdf",
+      "# *.png",
+      "# *.tif",
+      "$0"
+    ]
+  },
+  "Use SublimeText.gitignore": {
+    "prefix": "SublimeText.gitignore",
+    "description": "GitHub gitignore: Global/SublimeText.gitignore",
+    "body": [
+      "# Cache files for Sublime Text",
+      "*.tmlanguage.cache",
+      "*.tmPreferences.cache",
+      "*.stTheme.cache",
+      "",
+      "# Workspace files are user-specific",
+      "*.sublime-workspace",
+      "",
+      "# Project files should be checked into the repository, unless a significant",
+      "# proportion of contributors will probably not be using Sublime Text",
+      "# *.sublime-project",
+      "",
+      "# SFTP configuration file",
+      "sftp-config.json",
+      "sftp-config-alt*.json",
+      "",
+      "# Package control specific files",
+      "Package Control.last-run",
+      "Package Control.ca-list",
+      "Package Control.ca-bundle",
+      "Package Control.system-ca-bundle",
+      "Package Control.cache/",
+      "Package Control.ca-certs/",
+      "Package Control.merged-ca-bundle",
+      "Package Control.user-ca-bundle",
+      "oscrypto-ca-bundle.crt",
+      "bh_unicode_properties.cache",
+      "",
+      "# Sublime-github package stores a github token in this file",
+      "# https://packagecontrol.io/packages/sublime-github",
+      "GitHub.sublime-settings",
+      "$0"
+    ]
+  },
+  "Use Syncthing.gitignore": {
+    "prefix": "Syncthing.gitignore",
+    "description": "GitHub gitignore: Global/Syncthing.gitignore",
+    "body": [
+      "# Syncthing caches",
+      ".stversions",
+      "",
+      "# Local folder marker",
+      ".stfolder/",
+      "",
+      "# Temporary files created during synchronization",
+      ".syncthing.*.tmp",
+      "~syncthing~*.tmp",
+      "$0"
+    ]
+  },
+  "Use SynopsysVCS.gitignore": {
+    "prefix": "SynopsysVCS.gitignore",
+    "description": "GitHub gitignore: Global/SynopsysVCS.gitignore",
+    "body": [
+      "# Waveform formats",
+      "*.vcd",
+      "*.vpd",
+      "*.evcd",
+      "*.fsdb",
+      "",
+      "# Default name of the simulation executable.  A different name can be",
+      "# specified with this switch (the associated daidir database name is",
+      "# also taken from here):  -o <path>/<filename>",
+      "simv",
+      "",
+      "# Generated for Verilog and VHDL top configs",
+      "simv.daidir/",
+      "simv.db.dir/",
+      "",
+      "# Infrastructure necessary to co-simulate SystemC models with",
+      "# Verilog/VHDL models.  An alternate directory may be specified with this",
+      "# switch:  -Mdir=<directory_path>",
+      "csrc/",
+      "",
+      "# Log file - the following switch allows to specify the file that will be",
+      "# used to write all messages from simulation:  -l <filename>",
+      "*.log",
+      "",
+      "# Coverage results (generated with urg) and database location.  The",
+      "# following switch can also be used:  urg -dir <coverage_directory>.vdb",
+      "simv.vdb/",
+      "urgReport/",
+      "",
+      "# DVE and UCLI related files.",
+      "DVEfiles/",
+      "ucli.key",
+      "",
+      "# When the design is elaborated for DirectC, the following file is created",
+      "# with declarations for C/C++ functions.",
+      "vc_hdrs.h",
+      "$0"
+    ]
+  },
+  "Use Tags.gitignore": {
+    "prefix": "Tags.gitignore",
+    "description": "GitHub gitignore: Global/Tags.gitignore",
+    "body": [
+      "# Ignore tags created by etags, ctags, gtags (GNU global) and cscope",
+      "TAGS",
+      ".TAGS",
+      "!TAGS/",
+      "tags",
+      ".tags",
+      "!tags/",
+      "gtags.files",
+      "GTAGS",
+      "GRTAGS",
+      "GPATH",
+      "GSYMS",
+      "cscope.files",
+      "cscope.out",
+      "cscope.in.out",
+      "cscope.po.out",
+      "$0"
+    ]
+  },
+  "Use TextMate.gitignore": {
+    "prefix": "TextMate.gitignore",
+    "description": "GitHub gitignore: Global/TextMate.gitignore",
+    "body": [
+      "*.tmproj",
+      "*.tmproject",
+      "tmtags",
+      "$0"
+    ]
+  },
+  "Use TortoiseGit.gitignore": {
+    "prefix": "TortoiseGit.gitignore",
+    "description": "GitHub gitignore: Global/TortoiseGit.gitignore",
+    "body": [
+      "# Project-level settings",
+      "/.tgitconfig",
+      "$0"
+    ]
+  },
+  "Use Vagrant.gitignore": {
+    "prefix": "Vagrant.gitignore",
+    "description": "GitHub gitignore: Global/Vagrant.gitignore",
+    "body": [
+      "# General",
+      ".vagrant/",
+      "",
+      "# Log files (if you are creating logs in debug mode, uncomment this)",
+      "# *.log",
+      "$0"
+    ]
+  },
+  "Use Vim.gitignore": {
+    "prefix": "Vim.gitignore",
+    "description": "GitHub gitignore: Global/Vim.gitignore",
+    "body": [
+      "# Swap",
+      "[._]*.s[a-v][a-z]",
+      "# comment out the next line if you don't need vector files",
+      "!*.svg",
+      "[._]*.sw[a-p]",
+      "[._]s[a-rt-v][a-z]",
+      "[._]ss[a-gi-z]",
+      "[._]sw[a-p]",
+      "",
+      "# Session",
+      "Session.vim",
+      "Sessionx.vim",
+      "",
+      "# Temporary",
+      ".netrwhist",
+      "*~",
+      "# Auto-generated tag files",
+      "tags",
+      "# Persistent undo",
+      "[._]*.un~",
+      "$0"
+    ]
+  },
+  "Use VirtualEnv.gitignore": {
+    "prefix": "VirtualEnv.gitignore",
+    "description": "GitHub gitignore: Global/VirtualEnv.gitignore",
+    "body": [
+      "# Virtualenv",
+      "# https://realpython.com/python-virtual-environments-a-primer/#the-virtualenv-project",
+      ".venv/",
+      "venv/",
+      ".python-version",
+      "",
+      "# pyenv: Simple Python Version Management",
+      "pyvenv.cfg",
+      "",
+      "# pip: package installer for Python",
+      "pip-selfcheck.json",
+      "",
+      "# Custom python interpreter",
+      ".Python",
+      "[Bb]in",
+      "[Ii]nclude",
+      "[Ll]ib",
+      "[Ll]ib64",
+      "[Ll]ocal",
+      "[Ss]cripts",
+      "$0"
+    ]
+  },
+  "Use Virtuoso.gitignore": {
+    "prefix": "Virtuoso.gitignore",
+    "description": "GitHub gitignore: Global/Virtuoso.gitignore",
+    "body": [
+      "# Gitignore for Cadence Virtuoso",
+      "################################################################",
+      "",
+      "# Log files",
+      "*.log",
+      "panic*.log.*",
+      "",
+      "# OpenAccess database lock files",
+      "*.cdslck*",
+      "",
+      "# Run directories for layout vs. schematic and design rule check",
+      "lvsRunDir/*",
+      "drcRunDir/*",
+      "",
+      "# Abstract generation tool",
+      "abstract.log*",
+      "abstract.record*",
+      "$0"
+    ]
+  },
+  "Use VisualStudioCode.gitignore": {
+    "prefix": "VisualStudioCode.gitignore",
+    "description": "GitHub gitignore: Global/VisualStudioCode.gitignore",
+    "body": [
+      "# Visual Studio Code",
+      ".vscode/*",
+      "!.vscode/settings.json",
+      "!.vscode/tasks.json",
+      "!.vscode/launch.json",
+      "!.vscode/extensions.json",
+      "!.vscode/*.code-snippets",
+      "!*.code-workspace",
+      "",
+      "# Built Visual Studio Code Extensions",
+      "*.vsix",
+      "$0"
+    ]
+  },
+  "Use WebMethods.gitignore": {
+    "prefix": "WebMethods.gitignore",
+    "description": "GitHub gitignore: Global/WebMethods.gitignore",
+    "body": [
+      "**/IntegrationServer/datastore/",
+      "**/IntegrationServer/db/",
+      "**/IntegrationServer/DocumentStore/",
+      "**/IntegrationServer/lib/",
+      "**/IntegrationServer/logs/",
+      "**/IntegrationServer/replicate/",
+      "**/IntegrationServer/sdk/",
+      "**/IntegrationServer/support/",
+      "**/IntegrationServer/update/",
+      "**/IntegrationServer/userFtpRoot/",
+      "**/IntegrationServer/web/",
+      "**/IntegrationServer/WmRepository4/",
+      "**/IntegrationServer/XAStore/",
+      "**/IntegrationServer/packages/Wm*/",
+      "$0"
+    ]
+  },
+  "Use Windows.gitignore": {
+    "prefix": "Windows.gitignore",
+    "description": "GitHub gitignore: Global/Windows.gitignore",
+    "body": [
+      "# Windows thumbnail cache files",
+      "Thumbs.db",
+      "Thumbs.db:encryptable",
+      "ehthumbs.db",
+      "ehthumbs_vista.db",
+      "",
+      "# Dump file",
+      "*.stackdump",
+      "",
+      "# Folder config file",
+      "[Dd]esktop.ini",
+      "",
+      "# Recycle Bin used on file shares",
+      "\\$RECYCLE.BIN/",
+      "",
+      "# Windows Installer files",
+      "*.cab",
+      "*.msi",
+      "*.msix",
+      "*.msm",
+      "*.msp",
+      "",
+      "# Windows shortcuts",
+      "*.lnk",
+      "$0"
+    ]
+  },
+  "Use Xcode.gitignore": {
+    "prefix": "Xcode.gitignore",
+    "description": "GitHub gitignore: Global/Xcode.gitignore",
+    "body": [
+      "## User settings",
+      "xcuserdata/",
+      "$0"
+    ]
+  },
+  "Use XilinxISE.gitignore": {
+    "prefix": "XilinxISE.gitignore",
+    "description": "GitHub gitignore: Global/XilinxISE.gitignore",
+    "body": [
+      "# intermediate build files",
+      "*.bgn",
+      "*.bit",
+      "*.bld",
+      "*.cmd_log",
+      "*.drc",
+      "*.ll",
+      "*.lso",
+      "*.msd",
+      "*.msk",
+      "*.ncd",
+      "*.ngc",
+      "*.ngd",
+      "*.ngr",
+      "*.pad",
+      "*.par",
+      "*.pcf",
+      "*.prj",
+      "*.ptwx",
+      "*.rbb",
+      "*.rbd",
+      "*.stx",
+      "*.syr",
+      "*.twr",
+      "*.twx",
+      "*.unroutes",
+      "*.ut",
+      "*.xpi",
+      "*.xst",
+      "*_bitgen.xwbt",
+      "*_envsettings.html",
+      "*_map.map",
+      "*_map.mrp",
+      "*_map.ngm",
+      "*_map.xrpt",
+      "*_ngdbuild.xrpt",
+      "*_pad.csv",
+      "*_pad.txt",
+      "*_par.xrpt",
+      "*_summary.html",
+      "*_summary.xml",
+      "*_usage.xml",
+      "*_xst.xrpt",
+      "",
+      "# iMPACT generated files",
+      "_impactbatch.log",
+      "impact.xsl",
+      "impact_impact.xwbt",
+      "ise_impact.cmd",
+      "webtalk_impact.xml",
+      "",
+      "# Core Generator generated files",
+      "xaw2verilog.log",
+      "",
+      "# project-wide generated files",
+      "*.gise",
+      "par_usage_statistics.html",
+      "usage_statistics_webtalk.html",
+      "webtalk.log",
+      "webtalk_pn.xml",
+      "",
+      "# generated folders",
+      "iseconfig/",
+      "xlnx_auto_0_xdb/",
+      "xst/",
+      "_ngo/",
+      "_xmsgs/",
+      "$0"
+    ]
+  },
+  "Use Zed.gitignore": {
+    "prefix": "Zed.gitignore",
+    "description": "GitHub gitignore: Global/Zed.gitignore",
+    "body": [
+      "# Zed",
+      "# https://zed.dev/docs/configuring-zed#settings-files",
+      "#",
+      "# Zed stores project settings in a .zed/ directory, similar to .vscode/.",
+      "# By default, ignore the directory but allow commonly shared config files.",
+      "",
+      ".zed/*",
+      "!.zed/settings.json",
+      "!.zed/tasks.json",
+      "!.zed/debug.json",
+      "$0"
+    ]
+  },
+  "Use macOS.gitignore": {
+    "prefix": "macOS.gitignore",
+    "description": "GitHub gitignore: Global/macOS.gitignore",
+    "body": [
+      "# General",
+      ".DS_Store",
+      ".localized",
+      "__MACOSX/",
+      ".AppleDouble",
+      ".LSOverride",
+      "Icon[[:cntrl:]]",
+      "",
+      "# Resource forks",
+      "._*",
+      "",
+      "# Files and directories that might appear in the root of a volume",
+      ".DocumentRevisions-V100",
+      ".fseventsd",
+      ".Spotlight-V100",
+      ".TemporaryItems",
+      ".Trashes",
+      ".VolumeIcon.icns",
+      ".com.apple.timemachine.donotpresent",
+      ".com.apple.timemachine.supported",
+      ".PKInstallSandboxManager",
+      ".PKInstallSandboxManager-SystemSoftware",
+      ".hotfiles.btree",
+      ".vol",
+      ".file",
+      ".disk_label*",
+      "lost+found",
+      ".HFS+ Private Directory Data[[:cntrl:]]",
+      "",
+      "# Directories potentially created on remote AFP share",
+      ".AppleDB",
+      ".AppleDesktop",
+      "Network Trash Folder",
+      "Temporary Items",
+      ".apdisk",
+      "",
+      "# Mac OS 6 to 9",
+      "Desktop DB",
+      "Desktop DF",
+      "TheFindByContentFolder",
+      "TheVolumeSettingsFolder",
+      ".FBCIndex",
+      ".FBCSemaphoreFile",
+      ".FBCLockFolder",
+      "",
+      "# Quota system",
+      ".quota.group",
+      ".quota.user",
+      ".quota.ops.group",
+      ".quota.ops.user",
+      "",
+      "# TimeMachine",
+      "Backups.backupdb",
+      ".MobileBackups",
+      ".MobileBackups.trash",
+      "MobileBackups.trash",
+      "tmbootpicker.efi",
+      "$0"
+    ]
+  },
+  "Use mise.gitignore": {
+    "prefix": "mise.gitignore",
+    "description": "GitHub gitignore: Global/mise.gitignore",
+    "body": [
+      "# https://mise.jdx.dev/configuration.html",
+      "# https://mise.jdx.dev/configuration/environments.html",
+      ".mise.*.local.toml",
+      ".mise.local.toml",
+      "mise.*.local.toml",
+      "mise.local.toml",
+      "**/.mise/*.local.toml",
+      "**/mise/*.local.toml",
+      "**/mise/conf.d/*.local.toml",
+      "",
+      "# https://mise.jdx.dev/dev-tools/mise-lock.html#local-lockfiles",
+      "# https://mise.jdx.dev/dev-tools/mise-lock.html#environment-specific-lockfiles",
+      "mise.local.lock",
+      "mise.*.local.lock",
+      "",
+      "# https://mise.jdx.dev/configuration.html#tool-versions",
+      "#.tool-versions",
       "$0"
     ]
   }

@@ -1,0 +1,112 @@
+name: Update Zed Registry
+
+on:
+  push:
+    paths:
+      - extension.toml
+      - .github/workflows/update-zed-registry.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  propose:
+    if: >-
+      github.repository == 'hjr265/zed-gitignore-templates' &&
+      github.ref == format('refs/heads/{0}', github.event.repository.default_branch) &&
+      vars.ZED_REGISTRY_FORK != '' &&
+      vars.ZED_REGISTRY_FORK != 'zed-industries/extensions'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: zed-registry
+    concurrency:
+      group: update-zed-registry
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          path: extension
+          persist-credentials: false
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: zed-industries/extensions
+          ref: main
+          path: registry
+          persist-credentials: false
+
+      - name: Prepare registry version and submodule
+        id: prepare
+        shell: bash
+        run: |
+          submodule=extensions/gitignore-templates
+          source_url=https://github.com/hjr265/zed-gitignore-templates.git
+          test "$(git -C registry config --file .gitmodules "submodule.$submodule.url")" = "$source_url"
+
+          # A delayed approval must not replace the proposal for a newer version.
+          git -C extension fetch --depth 1 origin "$GITHUB_REF"
+          current_manifest="$RUNNER_TEMP/current-extension.toml"
+          git -C extension show FETCH_HEAD:extension.toml > "$current_manifest"
+
+          version="$(python3 - "$current_manifest" <<'PY'
+          import re
+          import sys
+          import tomllib
+          from pathlib import Path
+
+          name = "gitignore-templates"
+          manifest = tomllib.loads(Path("extension/extension.toml").read_text(encoding="utf-8"))
+          current = tomllib.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+          registry = Path("registry/extensions.toml")
+          text = registry.read_text(encoding="utf-8")
+          entry = tomllib.loads(text)[name]
+          if manifest["id"] != name or entry["submodule"] != f"extensions/{name}":
+              raise SystemExit("Unexpected extension ID or registry submodule")
+
+          version = manifest["version"]
+          versions = (version, current["version"], entry["version"])
+          if any(not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", value) for value in versions):
+              raise SystemExit("Expected numeric extension versions")
+          candidate, latest, published = (tuple(map(int, value.split("."))) for value in versions)
+          if candidate != latest or candidate <= published:
+              raise SystemExit(0)
+
+          before, header, after = text.partition(f"\n[{name}]\n")
+          block, next_header, rest = after.partition("\n[")
+          block, count = re.subn(r'^version\s*=\s*"[^"\n]+"$', f'version = "{version}"', block, flags=re.MULTILINE)
+          if count != 1:
+              raise SystemExit("Expected one version line in the registry entry")
+          registry.write_text(before + header + block + next_header + rest, encoding="utf-8")
+          print(version)
+          PY
+          )"
+          if [[ -z "$version" ]]; then
+            echo "This version has been superseded or is already in the registry."
+            exit 0
+          fi
+
+          git -C registry submodule update --init --depth 1 -- "$submodule"
+          git -C "registry/$submodule" fetch --depth 1 origin "$GITHUB_SHA"
+          git -C "registry/$submodule" checkout --detach "$GITHUB_SHA"
+          git -C registry diff --check
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+      - name: Open or update the Zed registry pull request
+        if: steps.prepare.outputs.version != ''
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        with:
+          path: registry
+          base: main
+          push-to-fork: ${{ vars.ZED_REGISTRY_FORK }}
+          token: ${{ secrets.ZED_REGISTRY_TOKEN }}
+          branch: automation/gitignore-templates-registry
+          draft: always-true
+          commit-message: "chore: update gitignore-templates to v${{ steps.prepare.outputs.version }}"
+          title: "chore: update gitignore-templates to v${{ steps.prepare.outputs.version }}"
+          body: |
+            Update Gitignore Templates to ${{ steps.prepare.outputs.version }}.
+            Extension commit: https://github.com/hjr265/zed-gitignore-templates/commit/${{ github.sha }}
+          add-paths: |
+            extensions.toml
+            extensions/gitignore-templates

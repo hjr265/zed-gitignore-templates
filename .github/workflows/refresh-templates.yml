@@ -1,0 +1,88 @@
+name: Refresh Gitignore Templates
+
+on:
+  schedule:
+    - cron: "19 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: refresh-gitignore-templates
+
+jobs:
+  refresh:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: refs/heads/${{ github.event.repository.default_branch }}
+          persist-credentials: false
+
+      - name: Refresh catalogs and release metadata
+        shell: bash
+        run: |
+          upstream="$RUNNER_TEMP/github-gitignore"
+          git clone --depth 1 https://github.com/github/gitignore.git "$upstream"
+          python3 scripts/refresh.py "$upstream"
+          cmp 'snippets/gitignore.json' 'snippets/git ignore.json'
+
+          changes="$(git status --porcelain -- snippets/)"
+          if [[ -z "$changes" ]]; then
+            exit 0
+          fi
+
+          revision="$(git -C "$upstream" rev-parse HEAD)"
+          source_date="$(git -C "$upstream" log -1 --format=%cs)"
+          python3 - "$revision" "$source_date" <<'PY'
+          import re
+          import sys
+          from pathlib import Path
+
+          revision, source_date = sys.argv[1:]
+          manifest = Path("extension.toml")
+          manifest_text = manifest.read_text(encoding="utf-8")
+          version_pattern = r'^version = "(\d+)\.(\d+)\.(\d+)"$'
+          current = re.search(version_pattern, manifest_text, re.MULTILINE)
+          if current is None:
+              raise SystemExit("Expected a numeric version in extension.toml")
+
+          major, minor, patch = map(int, current.groups())
+          source_version = tuple(map(int, source_date.split("-")))
+          next_version = max((major, minor, patch + 1), source_version)
+          version = ".".join(map(str, next_version))
+          manifest_text = re.sub(version_pattern, f'version = "{version}"', manifest_text, flags=re.MULTILINE)
+
+          readme = Path("README.md")
+          readme_text, count = re.subn(
+              r"github/gitignore at `[a-f0-9]+`\]\(https://github\.com/github/gitignore/tree/[a-f0-9]+\)",
+              f"github/gitignore at `{revision[:7]}`](https://github.com/github/gitignore/tree/{revision})",
+              readme.read_text(encoding="utf-8"),
+          )
+          if count != 1:
+              raise SystemExit("Expected one source revision link in README.md")
+
+          manifest.write_text(manifest_text, encoding="utf-8")
+          readme.write_text(readme_text, encoding="utf-8")
+          PY
+
+      - name: Open or update the refresh pull request
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        with:
+          branch: automation/refresh-gitignore-templates
+          draft: true
+          commit-message: "chore: refresh GitHub gitignore templates"
+          title: "chore: refresh GitHub gitignore templates"
+          body: |
+            Refresh both Gitignore snippet scopes from github/gitignore.
+            The linked source revision in the README identifies the catalog, and
+            the manifest version is ready for a Zed registry update after merge.
+          add-paths: |
+            README.md
+            extension.toml
+            snippets/gitignore.json
+            snippets/git ignore.json
